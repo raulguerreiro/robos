@@ -1,0 +1,38 @@
+2025-10-28 14:01:19,955 - INFO - INICIO DO TESTE
+2025-10-28 14:01:19,955 - INFO - ====== WebDriver manager ======
+2025-10-28 14:01:20,660 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 14:01:20,921 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 14:01:21,153 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 14:01:22,153 - INFO - OK: Navegador iniciado
+2025-10-28 14:01:22,153 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-10-28 14:01:26,969 - INFO - Preenchendo credenciais...
+2025-10-28 14:01:30,147 - INFO - OK: Login realizado
+2025-10-28 14:01:30,148 - INFO - Extraindo mensagens...
+2025-10-28 14:01:33,151 - ERROR - Erro ao extrair mensagens: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.123); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25dc48]
+	(No symbol) [0x0x24ce80]
+	(No symbol) [0x0x26b81b]
+	(No symbol) [0x0x2d1c25]
+	(No symbol) [0x0x2ec4d9]
+	(No symbol) [0x0x2cafc6]
+	(No symbol) [0x0x29c2ca]
+	(No symbol) [0x0x29d154]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	GetHandleVerifier [0x0x478158+100072]
+	GetHandleVerifier [0x0x4782f0+100480]
+	GetHandleVerifier [0x0x4625aa+11066]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:01:35,217 - INFO - Navegador fechado
+2025-10-28 14:01:35,217 - INFO - FIM DO TESTE

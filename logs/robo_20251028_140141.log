@@ -1,0 +1,1049 @@
+2025-10-28 14:01:41,058 - INFO - INICIO DO TESTE
+2025-10-28 14:01:41,058 - INFO - ====== WebDriver manager ======
+2025-10-28 14:01:41,740 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 14:01:41,993 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 14:01:42,235 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 14:01:43,226 - INFO - OK: Navegador iniciado
+2025-10-28 14:01:43,227 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-10-28 14:01:47,808 - INFO - Preenchendo credenciais...
+2025-10-28 14:01:50,975 - INFO - OK: Login realizado
+2025-10-28 14:01:50,976 - INFO - Extraindo mensagens...
+2025-10-28 14:01:53,990 - INFO - Encontradas 80 linhas com botoes
+2025-10-28 14:01:54,020 - INFO - [1/80] Processando: TT_SMK_Lucas_Souza
+2025-10-28 14:01:54,820 - INFO - Aguardando modal abrir...
+2025-10-28 14:01:56,843 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:01:56,876 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:01:57,878 - INFO - OK: Mensagem salva em: mensagens_copiadas/01_TT_SMK_Lucas_Souza.txt (387 caracteres)
+2025-10-28 14:01:57,939 - INFO - Modal fechado
+2025-10-28 14:01:58,962 - INFO - [2/80] Processando: HM_Robson_Otoni
+2025-10-28 14:02:00,764 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:02,781 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:02,809 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:03,810 - INFO - OK: Mensagem salva em: mensagens_copiadas/02_HM_Robson_Otoni.txt (386 caracteres)
+2025-10-28 14:02:03,852 - INFO - Modal fechado
+2025-10-28 14:02:04,903 - INFO - [3/80] Processando: TT_SMK_BH_Rafael_Vainstein
+2025-10-28 14:02:06,729 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:08,747 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:08,789 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:09,792 - INFO - OK: Mensagem salva em: mensagens_copiadas/03_TT_SMK_BH_Rafael_Vainstein.txt (393 caracteres)
+2025-10-28 14:02:09,821 - INFO - Modal fechado
+2025-10-28 14:02:10,860 - INFO - [4/80] Processando: TT_SMK_BH_Arthur_França
+2025-10-28 14:02:12,658 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:14,696 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:14,761 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:15,762 - INFO - OK: Mensagem salva em: mensagens_copiadas/04_TT_SMK_BH_Arthur_França.txt (392 caracteres)
+2025-10-28 14:02:15,796 - INFO - Modal fechado
+2025-10-28 14:02:16,818 - INFO - [5/80] Processando: HM_MD_Júnior_Desc
+2025-10-28 14:02:18,559 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:20,579 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:20,625 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:21,626 - INFO - OK: Mensagem salva em: mensagens_copiadas/05_HM_MD_Júnior_Desc.txt (365 caracteres)
+2025-10-28 14:02:21,663 - INFO - Modal fechado
+2025-10-28 14:02:22,683 - INFO - [6/80] Processando: HM_Fernando_Gaúcho
+2025-10-28 14:02:24,474 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:26,499 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:26,539 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:27,539 - INFO - OK: Mensagem salva em: mensagens_copiadas/06_HM_Fernando_Gaúcho.txt (386 caracteres)
+2025-10-28 14:02:27,575 - INFO - Modal fechado
+2025-10-28 14:02:28,597 - INFO - [7/80] Processando: HM_Tandy
+2025-10-28 14:02:30,383 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:32,413 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:32,479 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:33,480 - INFO - OK: Mensagem salva em: mensagens_copiadas/07_HM_Tandy.txt (354 caracteres)
+2025-10-28 14:02:33,516 - INFO - Modal fechado
+2025-10-28 14:02:34,543 - INFO - [8/80] Processando: TT_SMK_João_Bolizan
+2025-10-28 14:02:36,352 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:38,378 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:38,413 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:39,415 - INFO - OK: Mensagem salva em: mensagens_copiadas/08_TT_SMK_João_Bolizan.txt (385 caracteres)
+2025-10-28 14:02:39,467 - INFO - Modal fechado
+2025-10-28 14:02:40,487 - INFO - [9/80] Processando: 88Vip_-_Gilberto_Maranhão
+2025-10-28 14:02:42,281 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:44,309 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:44,360 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:45,362 - INFO - OK: Mensagem salva em: mensagens_copiadas/09_88Vip_-_Gilberto_Maranhão.txt (391 caracteres)
+2025-10-28 14:02:45,391 - INFO - Modal fechado
+2025-10-28 14:02:46,421 - INFO - [10/80] Processando: TT2_Lucas_Lerner
+2025-10-28 14:02:48,230 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:50,255 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:50,285 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:51,287 - INFO - OK: Mensagem salva em: mensagens_copiadas/10_TT2_Lucas_Lerner.txt (362 caracteres)
+2025-10-28 14:02:51,345 - INFO - Modal fechado
+2025-10-28 14:02:52,369 - INFO - [11/80] Processando: HM_DG_Guilherme_Nogueira
+2025-10-28 14:02:54,198 - INFO - Aguardando modal abrir...
+2025-10-28 14:02:56,223 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:02:56,277 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:02:57,280 - INFO - OK: Mensagem salva em: mensagens_copiadas/11_HM_DG_Guilherme_Nogueira.txt (390 caracteres)
+2025-10-28 14:02:57,309 - INFO - Modal fechado
+2025-10-28 14:02:58,360 - INFO - [12/80] Processando: HM_RSI_Kikinho
+2025-10-28 14:03:00,178 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:02,224 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:02,273 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:03,274 - INFO - OK: Mensagem salva em: mensagens_copiadas/12_HM_RSI_Kikinho.txt (360 caracteres)
+2025-10-28 14:03:03,314 - INFO - Modal fechado
+2025-10-28 14:03:04,359 - INFO - [13/80] Processando: RC_Bruno_Neves
+2025-10-28 14:03:06,177 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:08,229 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:08,310 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:09,311 - INFO - OK: Mensagem salva em: mensagens_copiadas/13_RC_Bruno_Neves.txt (380 caracteres)
+2025-10-28 14:03:09,349 - INFO - Modal fechado
+2025-10-28 14:03:10,372 - INFO - [14/80] Processando: TT_SMK_NF_Feitosa
+2025-10-28 14:03:12,182 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:14,222 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:14,251 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:15,252 - INFO - OK: Mensagem salva em: mensagens_copiadas/14_TT_SMK_NF_Feitosa.txt (359 caracteres)
+2025-10-28 14:03:15,290 - INFO - Modal fechado
+2025-10-28 14:03:16,310 - INFO - [15/80] Processando: TT2_Ariel_Levi
+2025-10-28 14:03:18,107 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:20,133 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:20,170 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:21,172 - INFO - OK: Mensagem salva em: mensagens_copiadas/15_TT2_Ariel_Levi.txt (378 caracteres)
+2025-10-28 14:03:21,217 - INFO - Modal fechado
+2025-10-28 14:03:22,268 - INFO - [16/80] Processando: TT2_Victor_Durante
+2025-10-28 14:03:24,066 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:26,089 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:26,137 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:27,138 - INFO - OK: Mensagem salva em: mensagens_copiadas/16_TT2_Victor_Durante.txt (382 caracteres)
+2025-10-28 14:03:27,173 - INFO - Modal fechado
+2025-10-28 14:03:28,228 - INFO - [17/80] Processando: TT_SMK2_João_Jubim
+2025-10-28 14:03:30,023 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:32,043 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:32,076 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:33,078 - INFO - OK: Mensagem salva em: mensagens_copiadas/17_TT_SMK2_João_Jubim.txt (382 caracteres)
+2025-10-28 14:03:33,107 - INFO - Modal fechado
+2025-10-28 14:03:34,127 - INFO - [18/80] Processando: RC_Silvio_Melo
+2025-10-28 14:03:35,931 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:37,951 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:37,983 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:38,985 - INFO - OK: Mensagem salva em: mensagens_copiadas/18_RC_Silvio_Melo.txt (376 caracteres)
+2025-10-28 14:03:39,018 - INFO - Modal fechado
+2025-10-28 14:03:40,043 - INFO - [19/80] Processando: TT_SMK_Enrico_Ditodaro
+2025-10-28 14:03:41,839 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:43,861 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:43,895 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:44,896 - INFO - OK: Mensagem salva em: mensagens_copiadas/19_TT_SMK_Enrico_Ditodaro.txt (384 caracteres)
+2025-10-28 14:03:44,932 - INFO - Modal fechado
+2025-10-28 14:03:45,953 - INFO - [20/80] Processando: HM_HA_Joaquim_jojoca
+2025-10-28 14:03:47,750 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:49,768 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:49,798 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:50,800 - INFO - OK: Mensagem salva em: mensagens_copiadas/20_HM_HA_Joaquim_jojoca.txt (382 caracteres)
+2025-10-28 14:03:50,833 - INFO - Modal fechado
+2025-10-28 14:03:51,878 - INFO - [21/80] Processando: RC_Gabriel_Crivellaro
+2025-10-28 14:03:53,675 - INFO - Aguardando modal abrir...
+2025-10-28 14:03:55,695 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:03:55,723 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:03:56,725 - INFO - OK: Mensagem salva em: mensagens_copiadas/21_RC_Gabriel_Crivellaro.txt (383 caracteres)
+2025-10-28 14:03:56,755 - INFO - Modal fechado
+2025-10-28 14:03:57,790 - INFO - [22/80] Processando: TT2_Demetrius
+2025-10-28 14:03:59,580 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:01,599 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:01,658 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:02,659 - INFO - OK: Mensagem salva em: mensagens_copiadas/22_TT2_Demetrius.txt (376 caracteres)
+2025-10-28 14:04:02,702 - INFO - Modal fechado
+2025-10-28 14:04:03,732 - INFO - [23/80] Processando: TT2_Jhonattan_Bonoldi
+2025-10-28 14:04:05,547 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:07,576 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:07,630 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:08,632 - INFO - OK: Mensagem salva em: mensagens_copiadas/23_TT2_Jhonattan_Bonoldi.txt (363 caracteres)
+2025-10-28 14:04:08,676 - INFO - Modal fechado
+2025-10-28 14:04:09,708 - INFO - [24/80] Processando: TT_SMK_Rafael_Takeda
+2025-10-28 14:04:11,527 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:13,561 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:13,621 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:14,623 - INFO - OK: Mensagem salva em: mensagens_copiadas/24_TT_SMK_Rafael_Takeda.txt (381 caracteres)
+2025-10-28 14:04:14,675 - INFO - Modal fechado
+2025-10-28 14:04:15,725 - INFO - [25/80] Processando: HM_Luciano_A_Brendon
+2025-10-28 14:04:17,558 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:19,597 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:19,661 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:20,664 - INFO - OK: Mensagem salva em: mensagens_copiadas/25_HM_Luciano_A_Brendon.txt (383 caracteres)
+2025-10-28 14:04:20,711 - INFO - Modal fechado
+2025-10-28 14:04:21,746 - INFO - [26/80] Processando: TT2_Tom_Gelpi
+2025-10-28 14:04:23,561 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:25,599 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:25,653 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:26,655 - INFO - OK: Mensagem salva em: mensagens_copiadas/26_TT2_Tom_Gelpi.txt (374 caracteres)
+2025-10-28 14:04:26,706 - INFO - Modal fechado
+2025-10-28 14:04:27,751 - INFO - [27/80] Processando: TT_SA_Bruno_Lopes
+2025-10-28 14:04:29,577 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:31,639 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:31,689 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:32,692 - INFO - OK: Mensagem salva em: mensagens_copiadas/27_TT_SA_Bruno_Lopes.txt (359 caracteres)
+2025-10-28 14:04:32,738 - INFO - Modal fechado
+2025-10-28 14:04:33,780 - INFO - [28/80] Processando: TT_SMK_Gustavo_Machado
+2025-10-28 14:04:35,585 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:37,619 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:37,679 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:38,680 - INFO - OK: Mensagem salva em: mensagens_copiadas/28_TT_SMK_Gustavo_Machado.txt (383 caracteres)
+2025-10-28 14:04:38,730 - INFO - Modal fechado
+2025-10-28 14:04:39,762 - INFO - [29/80] Processando: TT_SMK2_Candido
+2025-10-28 14:04:41,595 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:43,628 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:43,678 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:44,680 - INFO - OK: Mensagem salva em: mensagens_copiadas/29_TT_SMK2_Candido.txt (376 caracteres)
+2025-10-28 14:04:44,745 - INFO - Modal fechado
+2025-10-28 14:04:45,782 - INFO - [30/80] Processando: DM_Marcelo
+2025-10-28 14:04:47,555 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:49,594 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:49,652 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:50,654 - INFO - OK: Mensagem salva em: mensagens_copiadas/30_DM_Marcelo.txt (373 caracteres)
+2025-10-28 14:04:50,698 - INFO - Modal fechado
+2025-10-28 14:04:51,737 - INFO - [31/80] Processando: HM_IR_Sheikela
+2025-10-28 14:04:53,503 - INFO - Aguardando modal abrir...
+2025-10-28 14:04:55,536 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:04:55,597 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:04:56,598 - INFO - OK: Mensagem salva em: mensagens_copiadas/31_HM_IR_Sheikela.txt (375 caracteres)
+2025-10-28 14:04:56,642 - INFO - Modal fechado
+2025-10-28 14:04:57,675 - INFO - [32/80] Processando: HM_DMM_Tomás
+2025-10-28 14:04:59,490 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:01,540 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:01,588 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:02,590 - INFO - OK: Mensagem salva em: mensagens_copiadas/32_HM_DMM_Tomás.txt (354 caracteres)
+2025-10-28 14:05:02,628 - INFO - Modal fechado
+2025-10-28 14:05:03,655 - INFO - [33/80] Processando: TT_SMK_BH_Antonio_Henrique_Ferreira
+2025-10-28 14:05:05,463 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:07,486 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:07,543 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:08,546 - INFO - OK: Mensagem salva em: mensagens_copiadas/33_TT_SMK_BH_Antonio_Henrique_Ferreira.txt (396 caracteres)
+2025-10-28 14:05:08,595 - INFO - Modal fechado
+2025-10-28 14:05:09,625 - INFO - [34/80] Processando: 88Vip_-_WorkRômulo_Amigo_Thalao
+2025-10-28 14:05:11,447 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:13,475 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:13,522 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:14,525 - INFO - OK: Mensagem salva em: mensagens_copiadas/34_88Vip_-_WorkRômulo_Amigo_Thalao.txt (394 caracteres)
+2025-10-28 14:05:14,589 - INFO - Modal fechado
+2025-10-28 14:05:15,621 - INFO - [35/80] Processando: TT_SMK_BH_Eduardo_Guimarães
+2025-10-28 14:05:17,426 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:19,466 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:19,530 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:20,532 - INFO - OK: Mensagem salva em: mensagens_copiadas/35_TT_SMK_BH_Eduardo_Guimarães.txt (387 caracteres)
+2025-10-28 14:05:20,588 - INFO - Modal fechado
+2025-10-28 14:05:21,628 - INFO - [36/80] Processando: HM_DMM_Miguel_G
+2025-10-28 14:05:23,451 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:25,471 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:25,505 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:26,506 - INFO - OK: Mensagem salva em: mensagens_copiadas/36_HM_DMM_Miguel_G.txt (374 caracteres)
+2025-10-28 14:05:26,536 - INFO - Modal fechado
+2025-10-28 14:05:27,561 - INFO - [37/80] Processando: HM_VF_Vitor_Forte
+2025-10-28 14:05:29,377 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:31,420 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:31,456 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:32,459 - INFO - OK: Mensagem salva em: mensagens_copiadas/37_HM_VF_Vitor_Forte.txt (378 caracteres)
+2025-10-28 14:05:32,497 - INFO - Modal fechado
+2025-10-28 14:05:33,525 - INFO - [38/80] Processando: TT_SMK_UK_André_Gorentzvaig
+2025-10-28 14:05:35,340 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:37,387 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:37,435 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:38,436 - INFO - OK: Mensagem salva em: mensagens_copiadas/38_TT_SMK_UK_André_Gorentzvaig.txt (387 caracteres)
+2025-10-28 14:05:38,478 - INFO - Modal fechado
+2025-10-28 14:05:39,503 - INFO - [39/80] Processando: RC_Otávio_Tramontina
+2025-10-28 14:05:41,315 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:43,340 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:43,391 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:44,393 - INFO - OK: Mensagem salva em: mensagens_copiadas/39_RC_Otávio_Tramontina.txt (380 caracteres)
+2025-10-28 14:05:44,437 - INFO - Modal fechado
+2025-10-28 14:05:45,471 - INFO - [40/80] Processando: TT_SMK_Johny_Lara
+2025-10-28 14:05:47,276 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:49,315 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:49,384 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:50,384 - INFO - OK: Mensagem salva em: mensagens_copiadas/40_TT_SMK_Johny_Lara.txt (376 caracteres)
+2025-10-28 14:05:50,436 - INFO - Modal fechado
+2025-10-28 14:05:51,474 - INFO - [41/80] Processando: TT_SMK2_Carlos_Moreira
+2025-10-28 14:05:53,284 - INFO - Aguardando modal abrir...
+2025-10-28 14:05:55,305 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:05:55,364 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:05:56,365 - INFO - OK: Mensagem salva em: mensagens_copiadas/41_TT_SMK2_Carlos_Moreira.txt (361 caracteres)
+2025-10-28 14:05:56,446 - INFO - Modal fechado
+2025-10-28 14:05:57,475 - INFO - [42/80] Processando: TT2_Guto
+2025-10-28 14:05:59,278 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:01,305 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:01,350 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:02,354 - INFO - OK: Mensagem salva em: mensagens_copiadas/42_TT2_Guto.txt (346 caracteres)
+2025-10-28 14:06:02,410 - INFO - Modal fechado
+2025-10-28 14:06:03,441 - INFO - [43/80] Processando: HM_HRR_Andre_Felipe
+2025-10-28 14:06:05,249 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:07,279 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:07,326 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:08,327 - INFO - OK: Mensagem salva em: mensagens_copiadas/43_HM_HRR_Andre_Felipe.txt (357 caracteres)
+2025-10-28 14:06:08,370 - INFO - Modal fechado
+2025-10-28 14:06:09,400 - INFO - [44/80] Processando: TT_SMK_UK_Rafael_Lutfalla
+2025-10-28 14:06:11,172 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:13,200 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:13,242 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:14,244 - INFO - OK: Mensagem salva em: mensagens_copiadas/44_TT_SMK_UK_Rafael_Lutfalla.txt (365 caracteres)
+2025-10-28 14:06:14,285 - INFO - Modal fechado
+2025-10-28 14:06:15,336 - INFO - [45/80] Processando: TT_SA_Antonio_B
+2025-10-28 14:06:17,114 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:19,149 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:19,219 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:20,220 - INFO - OK: Mensagem salva em: mensagens_copiadas/45_TT_SA_Antonio_B.txt (355 caracteres)
+2025-10-28 14:06:20,273 - INFO - Modal fechado
+2025-10-28 14:06:21,301 - INFO - [46/80] Processando: TT_SMK2_Gustavo_Cocheira
+2025-10-28 14:06:23,108 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:25,134 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:25,179 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:26,180 - INFO - OK: Mensagem salva em: mensagens_copiadas/46_TT_SMK2_Gustavo_Cocheira.txt (364 caracteres)
+2025-10-28 14:06:26,213 - INFO - Modal fechado
+2025-10-28 14:06:27,240 - INFO - [47/80] Processando: TT2_Índio
+2025-10-28 14:06:29,038 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:31,065 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:31,120 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:32,122 - INFO - OK: Mensagem salva em: mensagens_copiadas/47_TT2_Índio.txt (349 caracteres)
+2025-10-28 14:06:32,157 - INFO - Modal fechado
+2025-10-28 14:06:33,192 - INFO - [48/80] Processando: TT_SA_Yuri_Ferreira
+2025-10-28 14:06:34,938 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:36,978 - INFO - Botao 'Copiar' encontrado!
+2025-10-28 14:06:37,043 - INFO - OK: Clicou em 'Copiar'
+2025-10-28 14:06:38,043 - INFO - OK: Mensagem salva em: mensagens_copiadas/48_TT_SA_Yuri_Ferreira.txt (359 caracteres)
+2025-10-28 14:06:38,087 - INFO - Modal fechado
+2025-10-28 14:06:39,126 - INFO - [49/80] Processando: TT_07_SP_Thomas_Gotsis
+2025-10-28 14:06:39,907 - INFO - Aguardando modal abrir...
+2025-10-28 14:06:41,971 - WARNING - Botao 'Copiar' nao encontrado para: TT_07_SP_Thomas_Gotsis
+2025-10-28 14:06:42,975 - ERROR - Erro ao processar linha 50: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,978 - ERROR - Erro ao processar linha 51: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,980 - ERROR - Erro ao processar linha 52: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,982 - ERROR - Erro ao processar linha 53: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,984 - ERROR - Erro ao processar linha 54: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,986 - ERROR - Erro ao processar linha 55: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,987 - ERROR - Erro ao processar linha 56: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,989 - ERROR - Erro ao processar linha 57: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,990 - ERROR - Erro ao processar linha 58: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,993 - ERROR - Erro ao processar linha 59: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,994 - ERROR - Erro ao processar linha 60: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,996 - ERROR - Erro ao processar linha 61: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,997 - ERROR - Erro ao processar linha 62: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:42,999 - ERROR - Erro ao processar linha 63: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,000 - ERROR - Erro ao processar linha 64: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,002 - ERROR - Erro ao processar linha 65: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,004 - ERROR - Erro ao processar linha 66: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,005 - ERROR - Erro ao processar linha 67: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,007 - ERROR - Erro ao processar linha 68: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,008 - ERROR - Erro ao processar linha 69: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,010 - ERROR - Erro ao processar linha 70: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,011 - ERROR - Erro ao processar linha 71: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,013 - ERROR - Erro ao processar linha 72: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,014 - ERROR - Erro ao processar linha 73: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,015 - ERROR - Erro ao processar linha 74: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,017 - ERROR - Erro ao processar linha 75: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,018 - ERROR - Erro ao processar linha 76: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,020 - ERROR - Erro ao processar linha 77: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,021 - ERROR - Erro ao processar linha 78: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,023 - ERROR - Erro ao processar linha 79: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,024 - ERROR - Erro ao processar linha 80: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25da6b]
+	(No symbol) [0x0x29b5ab]
+	(No symbol) [0x0x2cb086]
+	(No symbol) [0x0x2c667c]
+	(No symbol) [0x0x2c5bf3]
+	(No symbol) [0x0x22e72d]
+	(No symbol) [0x0x22ecae]
+	(No symbol) [0x0x22f14d]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	(No symbol) [0x0x22e3e3]
+	(No symbol) [0x0x22db60]
+	GetHandleVerifier [0x0x80c20f+3852191]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 14:06:43,025 - INFO - OK: Total de mensagens salvas: 48
+2025-10-28 14:06:45,065 - INFO - Navegador fechado
+2025-10-28 14:06:45,065 - INFO - FIM DO TESTE

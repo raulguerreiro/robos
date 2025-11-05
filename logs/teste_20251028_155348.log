@@ -1,0 +1,34 @@
+2025-10-28 15:53:48,672 - INFO - INICIO DO TESTE
+2025-10-28 15:53:48,672 - INFO - ====== WebDriver manager ======
+2025-10-28 15:53:49,405 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:53:49,657 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:53:49,906 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:53:50,976 - INFO - OK: Navegador iniciado
+2025-10-28 15:53:50,977 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-10-28 15:53:55,724 - INFO - Preenchendo credenciais...
+2025-10-28 15:53:58,906 - INFO - OK: Login realizado
+2025-10-28 15:53:58,906 - INFO - Extraindo mensagens dos grupos: HM Leonel Junior, 88Vip - Tulio
+2025-10-28 15:54:01,925 - INFO - Encontradas 86 linhas no total
+2025-10-28 15:54:02,746 - INFO - [TESTE] Processando: HM Leonel Junior
+2025-10-28 15:54:06,582 - INFO - OK: Mensagem extraida: HM Leonel Junior (376 caracteres)
+2025-10-28 15:54:07,583 - INFO - [TESTE] Processando: 88Vip - Tulio
+2025-10-28 15:54:12,443 - INFO - OK: Mensagem extraida: 88Vip - Tulio (353 caracteres)
+2025-10-28 15:54:13,269 - INFO - Todos os grupos de teste foram processados!
+2025-10-28 15:54:13,269 - INFO - OK: Total de mensagens extraidas: 2
+2025-10-28 15:54:15,370 - INFO - Navegador fechado
+2025-10-28 15:54:15,372 - INFO - ====== WebDriver manager ======
+2025-10-28 15:54:16,018 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:54:16,294 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:54:16,531 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:54:17,550 - INFO - Abrindo WhatsApp Web...
+2025-10-28 15:54:37,953 - INFO - OK: WhatsApp Web conectado
+2025-10-28 15:54:37,953 - INFO - [1/2] Buscando grupo: HM Leonel Junior
+2025-10-28 15:54:44,538 - INFO - Digitando: HM Leonel Junior
+2025-10-28 15:55:01,993 - INFO - OK: Grupo aberto via ENTER: HM Leonel Junior
+2025-10-28 15:55:18,731 - INFO - OK: [1/2] Mensagem ENVIADA para: HM Leonel Junior
+2025-10-28 15:55:18,731 - INFO - [2/2] Buscando grupo: 88Vip - Tulio
+2025-10-28 15:55:25,387 - INFO - Digitando: 88Vip - Tulio
+2025-10-28 15:55:42,880 - INFO - OK: Grupo aberto via ENTER: 88Vip - Tulio
+2025-10-28 15:55:59,552 - INFO - OK: [2/2] Mensagem ENVIADA para: 88Vip - Tulio
+2025-10-28 15:56:01,787 - INFO - WhatsApp fechado
+2025-10-28 15:56:01,788 - INFO - FIM DO TESTE

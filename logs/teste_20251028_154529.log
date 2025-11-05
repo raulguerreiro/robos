@@ -1,0 +1,65 @@
+2025-10-28 15:45:29,650 - INFO - INICIO DO TESTE
+2025-10-28 15:45:29,650 - INFO - ====== WebDriver manager ======
+2025-10-28 15:45:30,339 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:45:30,586 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:45:30,821 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:45:31,828 - INFO - OK: Navegador iniciado
+2025-10-28 15:45:31,828 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-10-28 15:45:36,385 - INFO - Preenchendo credenciais...
+2025-10-28 15:45:39,594 - INFO - OK: Login realizado
+2025-10-28 15:45:39,594 - INFO - Extraindo mensagens APENAS dos grupos: HM Leonel Junior, 88Vip - Túlio
+2025-10-28 15:45:42,609 - INFO - Encontradas 86 linhas no total
+2025-10-28 15:45:43,483 - INFO - [TESTE] Processando: HM Leonel Junior
+2025-10-28 15:45:47,354 - INFO - OK: Mensagem extraida: HM Leonel Junior (376 caracteres)
+2025-10-28 15:45:49,226 - INFO - OK: Total de mensagens extraidas para TESTE: 1
+2025-10-28 15:45:51,337 - INFO - Navegador fechado
+2025-10-28 15:45:51,339 - INFO - Iniciando envio automatico para WhatsApp...
+2025-10-28 15:45:51,340 - INFO - ====== WebDriver manager ======
+2025-10-28 15:45:52,005 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:45:52,237 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:45:52,478 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:45:53,515 - INFO - Abrindo WhatsApp Web...
+2025-10-28 15:46:14,033 - INFO - OK: WhatsApp Web conectado (detectado via: div[contenteditable='true'])
+2025-10-28 15:46:14,033 - INFO - [1/1] Buscando grupo: HM Leonel Junior
+2025-10-28 15:46:17,058 - INFO - Caixa de busca encontrada: div[contenteditable='true'][data-tab='3']
+2025-10-28 15:46:20,710 - INFO - Digitando: HM Leonel Junior
+2025-10-28 15:46:25,803 - INFO - Tentativa 1: Clicando no primeiro resultado...
+2025-10-28 15:46:34,035 - WARNING - Tentativa 1 falhou: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x46fe43+66515]
+	GetHandleVerifier [0x0x46fe84+66580]
+	(No symbol) [0x0x25dc48]
+	(No symbol) [0x0x2a8704]
+	(No symbol) [0x0x2a8aab]
+	(No symbol) [0x0x2ef482]
+	(No symbol) [0x0x2cb214]
+	(No symbol) [0x0x2ecba7]
+	(No symbol) [0x0x2cafc6]
+	(No symbol) [0x0x29c2ca]
+	(No symbol) [0x0x29d154]
+	GetHandleVerifier [0x0x6c7353+2521315]
+	GetHandleVerifier [0x0x6c22d3+2500707]
+	GetHandleVerifier [0x0x497c94+229924]
+	GetHandleVerifier [0x0x4881f8+165768]
+	GetHandleVerifier [0x0x48ecad+193085]
+	GetHandleVerifier [0x0x478158+100072]
+	GetHandleVerifier [0x0x4782f0+100480]
+	GetHandleVerifier [0x0x4625aa+11066]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-28 15:46:34,037 - INFO - Tentativa 2: Pressionando ENTER...
+2025-10-28 15:46:38,145 - INFO - OK: Grupo aberto via ENTER: HM Leonel Junior
+2025-10-28 15:46:38,146 - INFO - Aguardando grupo abrir completamente...
+2025-10-28 15:46:42,156 - INFO - Caixa de mensagem encontrada: div[contenteditable='true'][data-tab='10']
+2025-10-28 15:46:42,156 - INFO - Clicando na caixa de mensagem...
+2025-10-28 15:46:44,229 - INFO - Copiando mensagem para clipboard...
+2025-10-28 15:46:44,736 - INFO - Colando mensagem com CTRL+V...
+2025-10-28 15:46:46,823 - INFO - OK: Mensagem colada com sucesso!
+2025-10-28 15:46:48,824 - INFO - Enviando mensagem (pressionando ENTER)...
+2025-10-28 15:46:48,911 - INFO - ENTER pressionado! Aguardando confirmacao...
+2025-10-28 15:46:54,913 - INFO - OK: [1/1] Mensagem ENVIADA para: HM Leonel Junior
+2025-10-28 15:46:54,915 - INFO - OK: Relatorio salvo em: relatorios/teste_20251028_154654.txt
+2025-10-28 15:46:57,104 - INFO - WhatsApp fechado
+2025-10-28 15:46:57,104 - INFO - FIM DO TESTE

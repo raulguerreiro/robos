@@ -1,0 +1,602 @@
+2025-11-03 02:55:33,434 - INFO - INICIO DO PROCESSAMENTO COMPLETO
+2025-11-03 02:55:33,435 - INFO - ====== WebDriver manager ======
+2025-11-03 02:55:34,253 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 02:55:34,609 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 02:55:34,861 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 02:55:35,409 - INFO - WebDriver version 141.0.7390.122 selected
+2025-11-03 02:55:35,413 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.122/win32/chromedriver-win32.zip
+2025-11-03 02:55:35,416 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.122/win32/chromedriver-win32.zip
+2025-11-03 02:55:35,840 - INFO - Driver downloading response is 200
+2025-11-03 02:55:36,526 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 02:55:36,887 - INFO - Driver has been saved in cache [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122]
+2025-11-03 02:55:38,983 - INFO - OK: Navegador iniciado
+2025-11-03 02:55:38,983 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-11-03 02:55:43,304 - INFO - Preenchendo credenciais...
+2025-11-03 02:55:46,496 - INFO - OK: Login realizado
+2025-11-03 02:55:46,496 - INFO - Extraindo mensagens de TODOS os clientes...
+2025-11-03 02:55:49,534 - INFO - Encontradas 204 linhas no total
+2025-11-03 02:55:49,649 - INFO - [1/204] Processando: HM MD Junior Barbosa
+2025-11-03 02:55:53,515 - INFO - OK: Mensagem extraida: HM MD Junior Barbosa (370 caracteres)
+2025-11-03 02:55:54,386 - INFO - [2/204] Processando: TT2 Rodrigo Zaborovisky
+2025-11-03 02:55:59,266 - INFO - OK: Mensagem extraida: TT2 Rodrigo Zaborovisky (399 caracteres)
+2025-11-03 02:56:00,155 - INFO - [3/204] Processando: HM DL Renato Oliveira
+2025-11-03 02:56:05,040 - INFO - OK: Mensagem extraida: HM DL Renato Oliveira (391 caracteres)
+2025-11-03 02:56:05,909 - INFO - [4/204] Processando: HM Robson Otoni
+2025-11-03 02:56:10,791 - INFO - OK: Mensagem extraida: HM Robson Otoni (388 caracteres)
+2025-11-03 02:56:11,697 - INFO - [5/204] Processando: HM Victor Teixeira
+2025-11-03 02:56:16,602 - INFO - OK: Mensagem extraida: HM Victor Teixeira (388 caracteres)
+2025-11-03 02:56:17,483 - INFO - [6/204] Processando: TT SMK BH Arthur França
+2025-11-03 02:56:22,379 - INFO - OK: Mensagem extraida: TT SMK BH Arthur França (396 caracteres)
+2025-11-03 02:56:23,278 - INFO - [7/204] Processando: TT2 Ariel Levi
+2025-11-03 02:56:28,189 - INFO - OK: Mensagem extraida: TT2 Ariel Levi (387 caracteres)
+2025-11-03 02:56:29,094 - INFO - [8/204] Processando: HM HA Duarte mixbets
+2025-11-03 02:56:34,015 - INFO - OK: Mensagem extraida: HM HA Duarte mixbets (389 caracteres)
+2025-11-03 02:56:34,923 - INFO - [9/204] Processando: TT SMK BH Rafael Vainstein
+2025-11-03 02:56:39,854 - INFO - OK: Mensagem extraida: TT SMK BH Rafael Vainstein (397 caracteres)
+2025-11-03 02:56:40,752 - INFO - [10/204] Processando: TT SMK2 Carlos Moreira
+2025-11-03 02:56:45,654 - INFO - OK: Mensagem extraida: TT SMK2 Carlos Moreira (392 caracteres)
+2025-11-03 02:56:46,543 - INFO - [11/204] Processando: HM HA Joaquim jojoca
+2025-11-03 02:56:51,392 - INFO - OK: Mensagem extraida: HM HA Joaquim jojoca (390 caracteres)
+2025-11-03 02:56:52,274 - INFO - [12/204] Processando: 88Vip - Work RC/Renan Cardoso
+2025-11-03 02:56:57,144 - INFO - OK: Mensagem extraida: 88Vip - Work RC/Renan Cardoso (398 caracteres)
+2025-11-03 02:56:58,034 - INFO - [13/204] Processando: TT SMK NF Feitosa
+2025-11-03 02:57:02,962 - INFO - OK: Mensagem extraida: TT SMK NF Feitosa (366 caracteres)
+2025-11-03 02:57:03,855 - INFO - [14/204] Processando: TT2 Peccioli
+2025-11-03 02:57:08,754 - INFO - OK: Mensagem extraida: TT2 Peccioli (378 caracteres)
+2025-11-03 02:57:09,652 - INFO - [15/204] Processando: HM RM Adriano
+2025-11-03 02:57:14,555 - INFO - OK: Mensagem extraida: HM RM Adriano (381 caracteres)
+2025-11-03 02:57:15,458 - INFO - [16/204] Processando: HM HRR Fellype D
+2025-11-03 02:57:20,353 - INFO - OK: Mensagem extraida: HM HRR Fellype D (382 caracteres)
+2025-11-03 02:57:21,226 - INFO - [17/204] Processando: TT SMK2 Pedro Monjardim
+2025-11-03 02:57:26,084 - INFO - OK: Mensagem extraida: TT SMK2 Pedro Monjardim (389 caracteres)
+2025-11-03 02:57:26,966 - INFO - [18/204] Processando: 88Vip - Work/Rômulo Amigo Thalao
+2025-11-03 02:57:31,880 - INFO - OK: Mensagem extraida: 88Vip - Work/Rômulo Amigo Thalao (401 caracteres)
+2025-11-03 02:57:32,766 - INFO - [19/204] Processando: 88Vip - Work/Aliados
+2025-11-03 02:57:37,643 - INFO - OK: Mensagem extraida: 88Vip - Work/Aliados (386 caracteres)
+2025-11-03 02:57:38,532 - INFO - [20/204] Processando: 88Vip - Work RC/Plininho Kz
+2025-11-03 02:57:43,360 - INFO - OK: Mensagem extraida: 88Vip - Work RC/Plininho Kz (373 caracteres)
+2025-11-03 02:57:44,258 - INFO - [21/204] Processando: TT2 Alan Helf
+2025-11-03 02:57:49,112 - INFO - OK: Mensagem extraida: TT2 Alan Helf (382 caracteres)
+2025-11-03 02:57:50,008 - INFO - [22/204] Processando: HM HA Igor Sorteinfinita
+2025-11-03 02:57:54,830 - INFO - OK: Mensagem extraida: HM HA Igor Sorteinfinita (390 caracteres)
+2025-11-03 02:57:55,696 - INFO - [23/204] Processando: HM Romulo Sanford
+2025-11-03 02:58:00,579 - INFO - OK: Mensagem extraida: HM Romulo Sanford (383 caracteres)
+2025-11-03 02:58:01,470 - INFO - [24/204] Processando: RC Bruno Neves
+2025-11-03 02:58:06,392 - INFO - OK: Mensagem extraida: RC Bruno Neves (382 caracteres)
+2025-11-03 02:58:07,285 - INFO - [25/204] Processando: HM B. Fortal desc
+2025-11-03 02:58:12,112 - INFO - OK: Mensagem extraida: HM B. Fortal desc (385 caracteres)
+2025-11-03 02:58:13,005 - INFO - [26/204] Processando: HM RSI Matheus Suns
+2025-11-03 02:58:17,867 - INFO - OK: Mensagem extraida: HM RSI Matheus Suns (365 caracteres)
+2025-11-03 02:58:18,741 - INFO - [27/204] Processando: DM Marcelo
+2025-11-03 02:58:23,601 - INFO - OK: Mensagem extraida: DM Marcelo (379 caracteres)
+2025-11-03 02:58:24,491 - INFO - [28/204] Processando: HM Fernando Gaúcho
+2025-11-03 02:58:29,400 - INFO - OK: Mensagem extraida: HM Fernando Gaúcho (388 caracteres)
+2025-11-03 02:58:30,275 - INFO - [29/204] Processando: TT2 Demetrius
+2025-11-03 02:58:35,178 - INFO - OK: Mensagem extraida: TT2 Demetrius (383 caracteres)
+2025-11-03 02:58:36,050 - INFO - [30/204] Processando: TT2 Gabriel Motta
+2025-11-03 02:58:40,978 - INFO - OK: Mensagem extraida: TT2 Gabriel Motta (383 caracteres)
+2025-11-03 02:58:41,877 - INFO - [31/204] Processando: TT SMK NF André Leão
+2025-11-03 02:58:46,782 - INFO - OK: Mensagem extraida: TT SMK NF André Leão (368 caracteres)
+2025-11-03 02:58:47,671 - INFO - [32/204] Processando: HM RSI Kikinho
+2025-11-03 02:58:52,543 - INFO - OK: Mensagem extraida: HM RSI Kikinho (360 caracteres)
+2025-11-03 02:58:53,416 - INFO - [33/204] Processando: TT2 Tom Gelpi
+2025-11-03 02:58:58,323 - INFO - OK: Mensagem extraida: TT2 Tom Gelpi (379 caracteres)
+2025-11-03 02:58:59,213 - INFO - [34/204] Processando: TT SMK UK João de Lorenzo
+2025-11-03 02:59:04,106 - INFO - OK: Mensagem extraida: TT SMK UK João de Lorenzo (392 caracteres)
+2025-11-03 02:59:05,015 - INFO - [35/204] Processando: HM Tandy
+2025-11-03 02:59:09,937 - INFO - OK: Mensagem extraida: HM Tandy (355 caracteres)
+2025-11-03 02:59:10,825 - INFO - [36/204] Processando: HM Ygor Lima
+2025-11-03 02:59:15,643 - INFO - OK: Mensagem extraida: HM Ygor Lima (379 caracteres)
+2025-11-03 02:59:16,540 - INFO - [37/204] Processando: TT SMK Bruno Magri
+2025-11-03 02:59:21,362 - INFO - OK: Mensagem extraida: TT SMK Bruno Magri (387 caracteres)
+2025-11-03 02:59:22,286 - INFO - [38/204] Processando: TT2 Luiz Chiaroni
+2025-11-03 02:59:27,148 - INFO - OK: Mensagem extraida: TT2 Luiz Chiaroni (386 caracteres)
+2025-11-03 02:59:28,056 - INFO - [39/204] Processando: TT SMK João Bolizan
+2025-11-03 02:59:32,897 - INFO - OK: Mensagem extraida: TT SMK João Bolizan (385 caracteres)
+2025-11-03 02:59:33,780 - INFO - [40/204] Processando: TT2 Victor Durante
+2025-11-03 02:59:38,666 - INFO - OK: Mensagem extraida: TT2 Victor Durante (386 caracteres)
+2025-11-03 02:59:39,545 - INFO - [41/204] Processando: HM IR Victor Fernandes
+2025-11-03 02:59:44,430 - INFO - OK: Mensagem extraida: HM IR Victor Fernandes (368 caracteres)
+2025-11-03 02:59:45,320 - INFO - [42/204] Processando: HM VF Vitor forte 3
+2025-11-03 02:59:50,229 - INFO - OK: Mensagem extraida: HM VF Vitor forte 3 (385 caracteres)
+2025-11-03 02:59:51,116 - INFO - [43/204] Processando: HM DG Guilherme Nogueira
+2025-11-03 02:59:55,982 - INFO - OK: Mensagem extraida: HM DG Guilherme Nogueira (390 caracteres)
+2025-11-03 02:59:56,871 - INFO - [44/204] Processando: TT SMK UK Rafael Lutfalla
+2025-11-03 03:00:01,794 - INFO - OK: Mensagem extraida: TT SMK UK Rafael Lutfalla (392 caracteres)
+2025-11-03 03:00:02,673 - INFO - [45/204] Processando: TT2 Guto
+2025-11-03 03:00:07,590 - INFO - OK: Mensagem extraida: TT2 Guto (376 caracteres)
+2025-11-03 03:00:08,481 - INFO - [46/204] Processando: HM IR João Victor
+2025-11-03 03:00:13,384 - INFO - OK: Mensagem extraida: HM IR João Victor (383 caracteres)
+2025-11-03 03:00:14,272 - INFO - [47/204] Processando: TT SMK2 Ricardo Ferrari
+2025-11-03 03:00:19,137 - INFO - OK: Mensagem extraida: TT SMK2 Ricardo Ferrari (389 caracteres)
+2025-11-03 03:00:20,009 - INFO - [48/204] Processando: TT SMK Enrico Ditodaro
+2025-11-03 03:00:24,916 - INFO - OK: Mensagem extraida: TT SMK Enrico Ditodaro (390 caracteres)
+2025-11-03 03:00:25,791 - INFO - [49/204] Processando: DM Parceria HM/DM
+2025-11-03 03:00:30,642 - INFO - OK: Mensagem extraida: DM Parceria HM/DM (383 caracteres)
+2025-11-03 03:00:31,533 - INFO - [50/204] Processando: HM Bsop Silvio Melo
+2025-11-03 03:00:36,434 - INFO - OK: Mensagem extraida: HM Bsop Silvio Melo (385 caracteres)
+2025-11-03 03:00:37,331 - INFO - [51/204] Processando: TT SMK Rafael Takeda
+2025-11-03 03:00:42,223 - INFO - OK: Mensagem extraida: TT SMK Rafael Takeda (388 caracteres)
+2025-11-03 03:00:43,102 - INFO - [52/204] Processando: TT SMK2 Beni Khalili
+2025-11-03 03:00:47,955 - INFO - OK: Mensagem extraida: TT SMK2 Beni Khalili (386 caracteres)
+2025-11-03 03:00:48,859 - INFO - [53/204] Processando: TT SA Bruno Lopes
+2025-11-03 03:00:53,748 - INFO - OK: Mensagem extraida: TT SA Bruno Lopes (363 caracteres)
+2025-11-03 03:00:54,618 - INFO - [54/204] Processando: TT2 Rapha Cicone
+2025-11-03 03:00:59,446 - INFO - OK: Mensagem extraida: TT2 Rapha Cicone (382 caracteres)
+2025-11-03 03:01:00,321 - INFO - [55/204] Processando: HM DM Felipe Difini
+2025-11-03 03:01:05,188 - INFO - OK: Mensagem extraida: HM DM Felipe Difini (387 caracteres)
+2025-11-03 03:01:06,075 - INFO - [56/204] Processando: RC Otávio Tramontina
+2025-11-03 03:01:10,931 - INFO - OK: Mensagem extraida: RC Otávio Tramontina (386 caracteres)
+2025-11-03 03:01:11,813 - INFO - [57/204] Processando: TT2 Ximba
+2025-11-03 03:01:16,666 - INFO - OK: Mensagem extraida: TT2 Ximba (377 caracteres)
+2025-11-03 03:01:17,564 - INFO - [58/204] Processando: TT SMK Carlos Serafini
+2025-11-03 03:01:22,478 - INFO - OK: Mensagem extraida: TT SMK Carlos Serafini (388 caracteres)
+2025-11-03 03:01:23,412 - INFO - [59/204] Processando: TT2 Índio
+2025-11-03 03:01:28,303 - INFO - OK: Mensagem extraida: TT2 Índio (377 caracteres)
+2025-11-03 03:01:29,191 - INFO - [60/204] Processando: TT SMK BH Victor Freitas
+2025-11-03 03:01:34,085 - INFO - OK: Mensagem extraida: TT SMK BH Victor Freitas (390 caracteres)
+2025-11-03 03:01:35,002 - INFO - [61/204] Processando: HM Victor Azevedo
+2025-11-03 03:01:39,869 - INFO - OK: Mensagem extraida: HM Victor Azevedo (381 caracteres)
+2025-11-03 03:01:40,740 - INFO - [62/204] Processando: 88Vip - Work/Anthonny
+2025-11-03 03:01:45,659 - INFO - OK: Mensagem extraida: 88Vip - Work/Anthonny (363 caracteres)
+2025-11-03 03:01:46,536 - INFO - [63/204] Processando: TT SMK2 João Jubim
+2025-11-03 03:01:51,396 - INFO - OK: Mensagem extraida: TT SMK2 João Jubim (382 caracteres)
+2025-11-03 03:01:52,283 - INFO - [64/204] Processando: TT2 AB Diego
+2025-11-03 03:01:57,199 - INFO - OK: Mensagem extraida: TT2 AB Diego (374 caracteres)
+2025-11-03 03:01:58,074 - INFO - [65/204] Processando: TT SMK2 Caua Cotta
+2025-11-03 03:02:02,927 - INFO - OK: Mensagem extraida: TT SMK2 Caua Cotta (380 caracteres)
+2025-11-03 03:02:03,808 - INFO - [66/204] Processando: HM Alexandre Pereira
+2025-11-03 03:02:08,678 - INFO - OK: Mensagem extraida: HM Alexandre Pereira (362 caracteres)
+2025-11-03 03:02:09,564 - INFO - [67/204] Processando: 88Vip - Dudu
+2025-11-03 03:02:14,432 - INFO - OK: Mensagem extraida: 88Vip - Dudu (375 caracteres)
+2025-11-03 03:02:15,304 - INFO - [68/204] Processando: RC Gabriel Crivellaro
+2025-11-03 03:02:20,175 - INFO - OK: Mensagem extraida: RC Gabriel Crivellaro (383 caracteres)
+2025-11-03 03:02:21,047 - INFO - [69/204] Processando: TT SMK BH Mateus Manente
+2025-11-03 03:02:25,929 - INFO - OK: Mensagem extraida: TT SMK BH Mateus Manente (386 caracteres)
+2025-11-03 03:02:26,796 - INFO - [70/204] Processando: TT2 Pepe Luz
+2025-11-03 03:02:31,645 - INFO - OK: Mensagem extraida: TT2 Pepe Luz (374 caracteres)
+2025-11-03 03:02:32,522 - INFO - [71/204] Processando: HM Luciano A. Brendon
+2025-11-03 03:02:37,403 - INFO - OK: Mensagem extraida: HM Luciano A. Brendon (383 caracteres)
+2025-11-03 03:02:38,273 - INFO - [72/204] Processando: TT SMK2 Bernardo Ardenghi
+2025-11-03 03:02:43,165 - INFO - OK: Mensagem extraida: TT SMK2 Bernardo Ardenghi (389 caracteres)
+2025-11-03 03:02:44,041 - INFO - [73/204] Processando: TT2 Renato Magri
+2025-11-03 03:02:48,939 - INFO - OK: Mensagem extraida: TT2 Renato Magri (378 caracteres)
+2025-11-03 03:02:49,803 - INFO - [74/204] Processando: 88Vip - Work/Juarez
+2025-11-03 03:02:54,683 - INFO - OK: Mensagem extraida: 88Vip - Work/Juarez (383 caracteres)
+2025-11-03 03:02:55,551 - INFO - [75/204] Processando: TT RJ Rodrigo Maciel
+2025-11-03 03:03:00,409 - INFO - OK: Mensagem extraida: TT RJ Rodrigo Maciel (383 caracteres)
+2025-11-03 03:03:01,300 - INFO - [76/204] Processando: TT RJ Rafael Galvao
+2025-11-03 03:03:06,182 - INFO - OK: Mensagem extraida: TT RJ Rafael Galvao (380 caracteres)
+2025-11-03 03:03:07,057 - INFO - [77/204] Processando: TT SMK Victor Bonfim
+2025-11-03 03:03:11,897 - INFO - OK: Mensagem extraida: TT SMK Victor Bonfim (381 caracteres)
+2025-11-03 03:03:12,759 - INFO - [78/204] Processando: TT SMK BH Bruno Capanema
+2025-11-03 03:03:17,588 - INFO - OK: Mensagem extraida: TT SMK BH Bruno Capanema (385 caracteres)
+2025-11-03 03:03:18,473 - INFO - [79/204] Processando: HM David Ceará
+2025-11-03 03:03:23,344 - INFO - OK: Mensagem extraida: HM David Ceará (356 caracteres)
+2025-11-03 03:03:24,238 - INFO - [80/204] Processando: TT SMK BH Matheus Meirelles
+2025-11-03 03:03:29,068 - INFO - OK: Mensagem extraida: TT SMK BH Matheus Meirelles (391 caracteres)
+2025-11-03 03:03:29,944 - INFO - [81/204] Processando: TT SMk João Vitor Lorenzo
+2025-11-03 03:03:34,870 - INFO - OK: Mensagem extraida: TT SMk João Vitor Lorenzo (386 caracteres)
+2025-11-03 03:03:35,756 - INFO - [82/204] Processando: TT SMK2 Gabriel Morais
+2025-11-03 03:03:40,613 - INFO - OK: Mensagem extraida: TT SMK2 Gabriel Morais (383 caracteres)
+2025-11-03 03:03:41,516 - INFO - [83/204] Processando: TT SMK UK André Gorentzvaig
+2025-11-03 03:03:46,382 - INFO - OK: Mensagem extraida: TT SMK UK André Gorentzvaig (388 caracteres)
+2025-11-03 03:03:47,248 - INFO - [84/204] Processando: TT SMK BH Gabriel Dantas
+2025-11-03 03:03:52,080 - INFO - OK: Mensagem extraida: TT SMK BH Gabriel Dantas (385 caracteres)
+2025-11-03 03:03:52,981 - INFO - [85/204] Processando: TT SMK Rondonia
+2025-11-03 03:03:57,800 - INFO - OK: Mensagem extraida: TT SMK Rondonia (376 caracteres)
+2025-11-03 03:03:58,688 - INFO - [86/204] Processando: TT SMK Johny Lara
+2025-11-03 03:04:03,554 - INFO - OK: Mensagem extraida: TT SMK Johny Lara (380 caracteres)
+2025-11-03 03:04:04,447 - INFO - [87/204] Processando: HM IR Kael Figueiredo
+2025-11-03 03:04:09,270 - INFO - OK: Mensagem extraida: HM IR Kael Figueiredo (384 caracteres)
+2025-11-03 03:04:10,134 - INFO - [88/204] Processando: TT SMK BH Felipe Mattar
+2025-11-03 03:04:15,006 - INFO - OK: Mensagem extraida: TT SMK BH Felipe Mattar (387 caracteres)
+2025-11-03 03:04:15,875 - INFO - [89/204] Processando: TT SMK2 Candido
+2025-11-03 03:04:20,776 - INFO - OK: Mensagem extraida: TT SMK2 Candido (376 caracteres)
+2025-11-03 03:04:21,644 - INFO - [90/204] Processando: TT SMK Marcelo Francês
+2025-11-03 03:04:26,517 - INFO - OK: Mensagem extraida: TT SMK Marcelo Francês (383 caracteres)
+2025-11-03 03:04:27,400 - INFO - [91/204] Processando: TT SMK Felipe Clemente
+2025-11-03 03:04:32,322 - INFO - OK: Mensagem extraida: TT SMK Felipe Clemente (383 caracteres)
+2025-11-03 03:04:33,187 - INFO - [92/204] Processando: HM IR Pedro Mendonça
+2025-11-03 03:04:38,077 - INFO - OK: Mensagem extraida: HM IR Pedro Mendonça (381 caracteres)
+2025-11-03 03:04:38,969 - INFO - [93/204] Processando: HM DMM Tomás
+2025-11-03 03:04:43,861 - INFO - OK: Mensagem extraida: HM DMM Tomás (355 caracteres)
+2025-11-03 03:04:44,732 - INFO - [94/204] Processando: TT2 Ilan Rauchfeld
+2025-11-03 03:04:49,562 - INFO - OK: Mensagem extraida: TT2 Ilan Rauchfeld (382 caracteres)
+2025-11-03 03:04:50,451 - INFO - [95/204] Processando: TT SMK Gustavo Garça
+2025-11-03 03:04:55,263 - INFO - OK: Mensagem extraida: TT SMK Gustavo Garça (381 caracteres)
+2025-11-03 03:04:56,134 - INFO - [96/204] Processando: TT2 Ezequiel
+2025-11-03 03:05:01,046 - INFO - OK: Mensagem extraida: TT2 Ezequiel (373 caracteres)
+2025-11-03 03:05:01,923 - INFO - [97/204] Processando: TT SMK Rafael Zillo
+2025-11-03 03:05:06,734 - INFO - OK: Mensagem extraida: TT SMK Rafael Zillo (380 caracteres)
+2025-11-03 03:05:07,605 - INFO - [98/204] Processando: TT SMK2 Lucca Freire
+2025-11-03 03:05:12,496 - INFO - OK: Mensagem extraida: TT SMK2 Lucca Freire (381 caracteres)
+2025-11-03 03:05:13,379 - INFO - [99/204] Processando: 88Vip - Pedro Ikki
+2025-11-03 03:05:18,267 - INFO - OK: Mensagem extraida: 88Vip - Pedro Ikki (362 caracteres)
+2025-11-03 03:05:19,154 - INFO - [100/204] Processando: TT2 Fernando Porto
+2025-11-03 03:05:24,064 - INFO - OK: Mensagem extraida: TT2 Fernando Porto (379 caracteres)
+2025-11-03 03:05:24,925 - INFO - [101/204] Processando: 88Vip - Work/Luan
+2025-11-03 03:05:29,832 - INFO - OK: Mensagem extraida: 88Vip - Work/Luan (378 caracteres)
+2025-11-03 03:05:30,708 - INFO - [102/204] Processando: TT SMK BH Guilherme Cury
+2025-11-03 03:05:35,581 - INFO - OK: Mensagem extraida: TT SMK BH Guilherme Cury (385 caracteres)
+2025-11-03 03:05:36,490 - INFO - [103/204] Processando: TT2 Felipe Carioca
+2025-11-03 03:05:41,375 - INFO - OK: Mensagem extraida: TT2 Felipe Carioca (379 caracteres)
+2025-11-03 03:05:42,252 - INFO - [104/204] Processando: TT SMK Gustavo Machado
+2025-11-03 03:05:47,143 - INFO - OK: Mensagem extraida: TT SMK Gustavo Machado (382 caracteres)
+2025-11-03 03:05:48,008 - INFO - [105/204] Processando: MacolBets - Evandro Poker
+2025-11-03 03:05:52,872 - INFO - OK: Mensagem extraida: MacolBets - Evandro Poker (385 caracteres)
+2025-11-03 03:05:53,738 - INFO - [106/204] Processando: TT RJ Johnsin
+2025-11-03 03:05:58,620 - INFO - OK: Mensagem extraida: TT RJ Johnsin (373 caracteres)
+2025-11-03 03:05:59,505 - INFO - [107/204] Processando: TT2 Filippo Guizard
+2025-11-03 03:06:04,405 - INFO - OK: Mensagem extraida: TT2 Filippo Guizard (379 caracteres)
+2025-11-03 03:06:05,281 - INFO - [108/204] Processando: TT SMK Cainho Teixeira
+2025-11-03 03:06:10,173 - INFO - OK: Mensagem extraida: TT SMK Cainho Teixeira (382 caracteres)
+2025-11-03 03:06:11,069 - INFO - [109/204] Processando: HM Emanuel Vieira
+2025-11-03 03:06:15,937 - INFO - OK: Mensagem extraida: HM Emanuel Vieira (376 caracteres)
+2025-11-03 03:06:16,802 - INFO - [110/204] Processando: TT SMK BH Pedro Almeida
+2025-11-03 03:06:21,681 - INFO - OK: Mensagem extraida: TT SMK BH Pedro Almeida (381 caracteres)
+2025-11-03 03:06:22,568 - INFO - [111/204] Processando: TT2 Zé Decacche
+2025-11-03 03:06:27,386 - INFO - OK: Mensagem extraida: TT2 Zé Decacche (373 caracteres)
+2025-11-03 03:06:28,296 - INFO - [112/204] Processando: TT Marco Guizardi
+2025-11-03 03:06:33,175 - INFO - OK: Mensagem extraida: TT Marco Guizardi (375 caracteres)
+2025-11-03 03:06:34,044 - INFO - [113/204] Processando: TT 07 SP T. Lund
+2025-11-03 03:06:38,865 - INFO - OK: Mensagem extraida: TT 07 SP T. Lund (374 caracteres)
+2025-11-03 03:06:39,756 - INFO - [114/204] Processando: TT2 João Melega
+2025-11-03 03:06:44,648 - INFO - OK: Mensagem extraida: TT2 João Melega (373 caracteres)
+2025-11-03 03:06:45,519 - INFO - [115/204] Processando: 88Vip - Ryan Medeiros
+2025-11-03 03:06:50,445 - INFO - OK: Mensagem extraida: 88Vip - Ryan Medeiros (380 caracteres)
+2025-11-03 03:06:51,341 - INFO - [116/204] Processando: TT SMK BH Antonio Henrique Ferreira
+2025-11-03 03:06:56,235 - INFO - OK: Mensagem extraida: TT SMK BH Antonio Henrique Ferreira (396 caracteres)
+2025-11-03 03:06:57,133 - INFO - [117/204] Processando: HM DMM Miguel G.
+2025-11-03 03:07:01,991 - INFO - OK: Mensagem extraida: HM DMM Miguel G. (376 caracteres)
+2025-11-03 03:07:02,858 - INFO - [118/204] Processando: 88Vip - Work/Wilson
+2025-11-03 03:07:07,700 - INFO - OK: Mensagem extraida: 88Vip - Work/Wilson (359 caracteres)
+2025-11-03 03:07:08,583 - INFO - [119/204] Processando: TT SMK Lucca Guizardi
+2025-11-03 03:07:13,471 - INFO - OK: Mensagem extraida: TT SMK Lucca Guizardi (359 caracteres)
+2025-11-03 03:07:14,341 - INFO - [120/204] Processando: HM RSI Otavio Poker
+2025-11-03 03:07:19,159 - INFO - OK: Mensagem extraida: HM RSI Otavio Poker (357 caracteres)
+2025-11-03 03:07:20,033 - INFO - [121/204] Processando: TT SMK Sammy Tichauer
+2025-11-03 03:07:24,920 - INFO - OK: Mensagem extraida: TT SMK Sammy Tichauer (359 caracteres)
+2025-11-03 03:07:25,790 - INFO - [122/204] Processando: TT2 Bruno Denker
+2025-11-03 03:07:30,663 - INFO - OK: Mensagem extraida: TT2 Bruno Denker (354 caracteres)
+2025-11-03 03:07:31,549 - INFO - [123/204] Processando: TT SA Yuri Ferreira
+2025-11-03 03:07:36,426 - INFO - OK: Mensagem extraida: TT SA Yuri Ferreira (359 caracteres)
+2025-11-03 03:07:37,294 - INFO - [124/204] Processando: HM DM Henrique D
+2025-11-03 03:07:42,121 - INFO - OK: Mensagem extraida: HM DM Henrique D (356 caracteres)
+2025-11-03 03:07:42,982 - INFO - [125/204] Processando: TT SMK João Pedro Nery
+2025-11-03 03:07:47,804 - INFO - OK: Mensagem extraida: TT SMK João Pedro Nery (362 caracteres)
+2025-11-03 03:07:48,682 - INFO - [126/204] Processando: TT SMK BH Eduardo Guimarães
+2025-11-03 03:07:53,559 - INFO - OK: Mensagem extraida: TT SMK BH Eduardo Guimarães (370 caracteres)
+2025-11-03 03:07:54,433 - INFO - [127/204] Processando: TT SMK BH Gabriel Loreno
+2025-11-03 03:07:59,318 - INFO - OK: Mensagem extraida: TT SMK BH Gabriel Loreno (366 caracteres)
+2025-11-03 03:08:00,190 - INFO - [128/204] Processando: HM HRR Andre Felipe
+2025-11-03 03:08:05,031 - INFO - OK: Mensagem extraida: HM HRR Andre Felipe (360 caracteres)
+2025-11-03 03:08:05,897 - INFO - [129/204] Processando: TT SA Antonio B
+2025-11-03 03:08:10,758 - INFO - OK: Mensagem extraida: TT SA Antonio B (356 caracteres)
+2025-11-03 03:08:11,634 - INFO - [130/204] Processando: HM Eduardo Marzagao
+2025-11-03 03:08:16,509 - INFO - OK: Mensagem extraida: HM Eduardo Marzagao (359 caracteres)
+2025-11-03 03:08:17,379 - INFO - [131/204] Processando: HM Cabelim Poker
+2025-11-03 03:08:22,265 - INFO - OK: Mensagem extraida: HM Cabelim Poker (356 caracteres)
+2025-11-03 03:08:23,140 - INFO - [132/204] Processando: 88Vip - Work RC/André Sisconetto
+2025-11-03 03:08:28,037 - INFO - OK: Mensagem extraida: 88Vip - Work RC/André Sisconetto (372 caracteres)
+2025-11-03 03:08:28,910 - INFO - [133/204] Processando: TT2Luis Samaia
+2025-11-03 03:08:33,798 - INFO - OK: Mensagem extraida: TT2Luis Samaia (354 caracteres)
+2025-11-03 03:08:34,685 - INFO - [134/204] Processando: TT SMK BH Luiz Scussolino
+2025-11-03 03:08:39,586 - INFO - OK: Mensagem extraida: TT SMK BH Luiz Scussolino (365 caracteres)
+2025-11-03 03:08:40,461 - INFO - [135/204] Processando: TT2 Fabricio Sandi
+2025-11-03 03:08:45,336 - INFO - OK: Mensagem extraida: TT2 Fabricio Sandi (358 caracteres)
+2025-11-03 03:08:46,202 - INFO - [136/204] Processando: HM HRR Pedro Lima
+2025-11-03 03:08:51,078 - INFO - OK: Mensagem extraida: HM HRR Pedro Lima (357 caracteres)
+2025-11-03 03:08:51,947 - INFO - [137/204] Processando: TT SMK André Heller
+2025-11-03 03:08:56,838 - INFO - OK: Mensagem extraida: TT SMK André Heller (359 caracteres)
+2025-11-03 03:08:57,708 - INFO - [138/204] Processando: TT SMK2 Gustavo Cocheira
+2025-11-03 03:09:02,557 - INFO - OK: Mensagem extraida: TT SMK2 Gustavo Cocheira (367 caracteres)
+2025-11-03 03:09:03,425 - INFO - [139/204] Processando: TT RJ Conrado Fleury
+2025-11-03 03:09:08,299 - INFO - OK: Mensagem extraida: TT RJ Conrado Fleury (360 caracteres)
+2025-11-03 03:09:09,172 - INFO - [140/204] Processando: Felipe Gondim
+2025-11-03 03:09:13,992 - INFO - OK: Mensagem extraida: Felipe Gondim (353 caracteres)
+2025-11-03 03:09:14,883 - INFO - [141/204] Processando: HM VE Miguelzin
+2025-11-03 03:09:19,769 - INFO - OK: Mensagem extraida: HM VE Miguelzin (355 caracteres)
+2025-11-03 03:09:20,661 - INFO - [142/204] Processando: TT 07 SP Thomas Gotsis
+2025-11-03 03:09:25,526 - INFO - OK: Mensagem extraida: TT 07 SP Thomas Gotsis (365 caracteres)
+2025-11-03 03:09:26,394 - INFO - [143/204] Processando: TT2 Luigi Barbieri
+2025-11-03 03:09:31,234 - INFO - OK: Mensagem extraida: TT2 Luigi Barbieri (358 caracteres)
+2025-11-03 03:09:32,120 - INFO - [144/204] Processando: HM VE T. Neto
+2025-11-03 03:09:36,998 - INFO - OK: Mensagem extraida: HM VE T. Neto (355 caracteres)
+2025-11-03 03:09:37,922 - INFO - [145/204] Processando: TT2 Lucas Lerner
+2025-11-03 03:09:42,829 - INFO - OK: Mensagem extraida: TT2 Lucas Lerner (358 caracteres)
+2025-11-03 03:09:43,728 - INFO - [146/204] Processando: HM Juarez Zuum
+2025-11-03 03:09:48,636 - INFO - OK: Mensagem extraida: HM Juarez Zuum (354 caracteres)
+2025-11-03 03:09:49,579 - INFO - [147/204] Processando: TT SMK2 Lucas Youle
+2025-11-03 03:09:54,445 - INFO - OK: Mensagem extraida: TT SMK2 Lucas Youle (362 caracteres)
+2025-11-03 03:09:55,334 - INFO - [148/204] Processando: HM Felipe Farias
+2025-11-03 03:10:00,254 - INFO - OK: Mensagem extraida: HM Felipe Farias (356 caracteres)
+2025-11-03 03:10:01,144 - INFO - [149/204] Processando: 88Vip - Work RC/Criolo
+2025-11-03 03:10:06,034 - INFO - OK: Mensagem extraida: 88Vip - Work RC/Criolo (362 caracteres)
+2025-11-03 03:10:06,917 - INFO - [150/204] Processando: TT SMK2 Carlin Dias
+2025-11-03 03:10:11,856 - INFO - OK: Mensagem extraida: TT SMK2 Carlin Dias (359 caracteres)
+2025-11-03 03:10:12,764 - INFO - [151/204] Processando: HM Edipo Rabelo
+2025-11-03 03:10:17,638 - INFO - OK: Mensagem extraida: HM Edipo Rabelo (355 caracteres)
+2025-11-03 03:10:18,502 - INFO - [152/204] Processando: RC João Azambuja
+2025-11-03 03:10:23,337 - INFO - OK: Mensagem extraida: RC João Azambuja (356 caracteres)
+2025-11-03 03:10:24,223 - INFO - [153/204] Processando: TT2 Matheus Viveros
+2025-11-03 03:10:29,110 - INFO - OK: Mensagem extraida: TT2 Matheus Viveros (359 caracteres)
+2025-11-03 03:10:29,990 - INFO - [154/204] Processando: TT SMK NF Peu
+2025-11-03 03:10:34,881 - INFO - OK: Mensagem extraida: TT SMK NF Peu (357 caracteres)
+2025-11-03 03:10:35,758 - INFO - [155/204] Processando: HM Marquim Marpal
+2025-11-03 03:10:40,645 - INFO - OK: Mensagem extraida: HM Marquim Marpal (361 caracteres)
+2025-11-03 03:10:41,529 - INFO - [156/204] Processando: TT2 Tiago Barreira
+2025-11-03 03:10:46,379 - INFO - OK: Mensagem extraida: TT2 Tiago Barreira (363 caracteres)
+2025-11-03 03:10:47,266 - INFO - [157/204] Processando: TT £ SMK UK2 Robyn Ibgui
+2025-11-03 03:10:52,148 - INFO - OK: Mensagem extraida: TT £ SMK UK2 Robyn Ibgui (369 caracteres)
+2025-11-03 03:10:53,036 - INFO - [158/204] Processando: RC Léo Paiva
+2025-11-03 03:10:57,901 - INFO - OK: Mensagem extraida: RC Léo Paiva (359 caracteres)
+2025-11-03 03:10:58,784 - INFO - [159/204] Processando: HM VF Vitor Forte 2
+2025-11-03 03:11:03,669 - INFO - OK: Mensagem extraida: HM VF Vitor Forte 2 (363 caracteres)
+2025-11-03 03:11:04,543 - INFO - [160/204] Processando: TT $ SMK UK2 Jordan
+2025-11-03 03:11:09,364 - INFO - OK: Mensagem extraida: TT $ SMK UK2 Jordan (365 caracteres)
+2025-11-03 03:11:10,235 - INFO - [161/204] Processando: TT SMK Lucas Souza
+2025-11-03 03:11:15,117 - INFO - OK: Mensagem extraida: TT SMK Lucas Souza (365 caracteres)
+2025-11-03 03:11:15,989 - INFO - [162/204] Processando: HM HRR Mateus M.
+2025-11-03 03:11:20,862 - INFO - OK: Mensagem extraida: HM HRR Mateus M. (360 caracteres)
+2025-11-03 03:11:21,734 - INFO - [163/204] Processando: HM DMM Lucas Marasca
+2025-11-03 03:11:26,610 - INFO - OK: Mensagem extraida: HM DMM Lucas Marasca (364 caracteres)
+2025-11-03 03:11:27,481 - INFO - [164/204] Processando: HM Yuri Landim
+2025-11-03 03:11:32,367 - INFO - OK: Mensagem extraida: HM Yuri Landim (360 caracteres)
+2025-11-03 03:11:33,235 - INFO - [165/204] Processando: HM Pedro Henrique
+2025-11-03 03:11:38,061 - INFO - OK: Mensagem extraida: HM Pedro Henrique (361 caracteres)
+2025-11-03 03:11:38,948 - INFO - [166/204] Processando: 88Vip - Work/Vinicius
+2025-11-03 03:11:43,782 - INFO - OK: Mensagem extraida: 88Vip - Work/Vinicius (368 caracteres)
+2025-11-03 03:11:44,656 - INFO - [167/204] Processando: HM VF Luiz Eduardo
+2025-11-03 03:11:49,493 - INFO - OK: Mensagem extraida: HM VF Luiz Eduardo (362 caracteres)
+2025-11-03 03:11:50,373 - INFO - [168/204] Processando: HM RS Amauri Lenz
+2025-11-03 03:11:55,277 - INFO - OK: Mensagem extraida: HM RS Amauri Lenz (361 caracteres)
+2025-11-03 03:11:56,166 - INFO - [169/204] Processando: TT SMK Pedro Fernandes
+2025-11-03 03:12:01,098 - INFO - OK: Mensagem extraida: TT SMK Pedro Fernandes (369 caracteres)
+2025-11-03 03:12:01,977 - INFO - [170/204] Processando: TT2 HT Henrique T
+2025-11-03 03:12:06,866 - INFO - OK: Mensagem extraida: TT2 HT Henrique T (362 caracteres)
+2025-11-03 03:12:07,732 - INFO - [171/204] Processando: TT SMK Cadu Magalhães
+2025-11-03 03:12:12,572 - INFO - OK: Mensagem extraida: TT SMK Cadu Magalhães (366 caracteres)
+2025-11-03 03:12:13,443 - INFO - [172/204] Processando: TT SMK BH Bernardo Barcelos
+2025-11-03 03:12:18,372 - INFO - OK: Mensagem extraida: TT SMK BH Bernardo Barcelos (371 caracteres)
+2025-11-03 03:12:19,265 - INFO - [173/204] Processando: HM IR Sheikela
+2025-11-03 03:12:24,190 - INFO - OK: Mensagem extraida: HM IR Sheikela (360 caracteres)
+2025-11-03 03:12:25,093 - INFO - [174/204] Processando: TT2 Rick
+2025-11-03 03:12:30,039 - INFO - OK: Mensagem extraida: TT2 Rick (352 caracteres)
+2025-11-03 03:12:30,919 - INFO - [175/204] Processando: TT £ SMK UK2 Jaime John
+2025-11-03 03:12:35,813 - INFO - OK: Mensagem extraida: TT £ SMK UK2 Jaime John (367 caracteres)
+2025-11-03 03:12:36,677 - INFO - [176/204] Processando: HM Renan/Bruno
+2025-11-03 03:12:41,519 - INFO - OK: Mensagem extraida: HM Renan/Bruno (358 caracteres)
+2025-11-03 03:12:42,386 - INFO - [177/204] Processando: HM VF Vitor Forte
+2025-11-03 03:12:47,267 - INFO - OK: Mensagem extraida: HM VF Vitor Forte (365 caracteres)
+2025-11-03 03:12:48,140 - INFO - [178/204] Processando: TT2 Pedro Franco
+2025-11-03 03:12:53,038 - INFO - OK: Mensagem extraida: TT2 Pedro Franco (362 caracteres)
+2025-11-03 03:12:53,919 - INFO - [179/204] Processando: TT SMK2 Joao Marcelo
+2025-11-03 03:12:58,785 - INFO - OK: Mensagem extraida: TT SMK2 Joao Marcelo (365 caracteres)
+2025-11-03 03:12:59,928 - INFO - [180/204] Processando: HM Caio Castillo
+2025-11-03 03:13:04,765 - INFO - OK: Mensagem extraida: HM Caio Castillo (361 caracteres)
+2025-11-03 03:13:05,660 - INFO - [181/204] Processando: TT2 Pedro Gualtieri
+2025-11-03 03:13:10,542 - INFO - OK: Mensagem extraida: TT2 Pedro Gualtieri (366 caracteres)
+2025-11-03 03:13:11,401 - INFO - [182/204] Processando: TT SMK Guiga Vizoni
+2025-11-03 03:13:16,199 - INFO - OK: Mensagem extraida: TT SMK Guiga Vizoni (363 caracteres)
+2025-11-03 03:13:17,061 - INFO - [183/204] Processando: TT2 Vava Maluf
+2025-11-03 03:13:21,917 - INFO - OK: Mensagem extraida: TT2 Vava Maluf (360 caracteres)
+2025-11-03 03:13:22,801 - INFO - [184/204] Processando: HM IR Fernando Guilherme RN
+2025-11-03 03:13:27,653 - INFO - OK: Mensagem extraida: HM IR Fernando Guilherme RN (374 caracteres)
+2025-11-03 03:13:28,552 - INFO - [185/204] Processando: 88Vip - Gilberto Maranhão
+2025-11-03 03:13:33,410 - INFO - OK: Mensagem extraida: 88Vip - Gilberto Maranhão (369 caracteres)
+2025-11-03 03:13:34,315 - INFO - [186/204] Processando: RC Silvio Melo
+2025-11-03 03:13:39,195 - INFO - OK: Mensagem extraida: RC Silvio Melo (359 caracteres)
+2025-11-03 03:13:40,057 - INFO - [187/204] Processando: TT2 Jhonattan Bonoldi
+2025-11-03 03:13:44,919 - INFO - OK: Mensagem extraida: TT2 Jhonattan Bonoldi (368 caracteres)
+2025-11-03 03:13:45,787 - INFO - [188/204] Processando: TT SMK Renato Mot
+2025-11-03 03:13:50,664 - INFO - OK: Mensagem extraida: TT SMK Renato Mot (361 caracteres)
+2025-11-03 03:13:51,535 - INFO - [189/204] Processando: HM Egidio KG Futsal
+2025-11-03 03:13:56,385 - INFO - OK: Mensagem extraida: HM Egidio KG Futsal (364 caracteres)
+2025-11-03 03:13:57,247 - INFO - [190/204] Processando: 88Vip - Work/Marcelo
+2025-11-03 03:14:02,066 - INFO - OK: Mensagem extraida: 88Vip - Work/Marcelo (366 caracteres)
+2025-11-03 03:14:02,944 - INFO - [191/204] Processando: HM B. Domenico D.
+2025-11-03 03:14:07,793 - INFO - OK: Mensagem extraida: HM B. Domenico D. (364 caracteres)
+2025-11-03 03:14:08,657 - INFO - [192/204] Processando: HM HA Derivaldo Júnior
+2025-11-03 03:14:13,481 - INFO - OK: Mensagem extraida: HM HA Derivaldo Júnior (371 caracteres)
+2025-11-03 03:14:14,344 - INFO - [193/204] Processando: TT2 Bruno Heller
+2025-11-03 03:14:19,212 - INFO - OK: Mensagem extraida: TT2 Bruno Heller (364 caracteres)
+2025-11-03 03:14:20,091 - INFO - [194/204] Processando: HM Aurélio
+2025-11-03 03:14:24,944 - INFO - OK: Mensagem extraida: HM Aurélio (356 caracteres)
+2025-11-03 03:14:25,803 - INFO - [195/204] Processando: HM HA Gilberto
+2025-11-03 03:14:30,671 - INFO - OK: Mensagem extraida: HM HA Gilberto (360 caracteres)
+2025-11-03 03:14:31,550 - INFO - [196/204] Processando: TT2 Ronaldo Junio
+2025-11-03 03:14:36,418 - INFO - OK: Mensagem extraida: TT2 Ronaldo Junio (364 caracteres)
+2025-11-03 03:14:37,277 - INFO - [197/204] Processando: 88Vip - Work RC/Felipe
+2025-11-03 03:14:42,171 - INFO - OK: Mensagem extraida: 88Vip - Work RC/Felipe (370 caracteres)
+2025-11-03 03:14:43,041 - INFO - [198/204] Processando: HM FS Rodrigo Arruda
+2025-11-03 03:14:47,847 - INFO - OK: Mensagem extraida: HM FS Rodrigo Arruda (366 caracteres)
+2025-11-03 03:14:48,715 - INFO - [199/204] Processando: TT2 Joao Dhelomme
+2025-11-03 03:14:53,567 - INFO - OK: Mensagem extraida: TT2 Joao Dhelomme (366 caracteres)
+2025-11-03 03:14:54,423 - INFO - [200/204] Processando: HM MD Camila
+2025-11-03 03:14:59,224 - INFO - OK: Mensagem extraida: HM MD Camila (359 caracteres)
+2025-11-03 03:15:00,105 - INFO - [201/204] Processando: HM LM Rodrigo
+2025-11-03 03:15:04,946 - INFO - OK: Mensagem extraida: HM LM Rodrigo (365 caracteres)
+2025-11-03 03:15:05,824 - INFO - [202/204] Processando: HM Maicen/Diego Print
+2025-11-03 03:15:10,684 - INFO - OK: Mensagem extraida: HM Maicen/Diego Print (367 caracteres)
+2025-11-03 03:15:11,544 - INFO - [203/204] Processando: HM HRR Renato S
+2025-11-03 03:15:16,421 - INFO - OK: Mensagem extraida: HM HRR Renato S (361 caracteres)
+2025-11-03 03:15:17,284 - INFO - [204/204] Processando: HM MD Júnior Desc.
+2025-11-03 03:15:22,097 - INFO - OK: Mensagem extraida: HM MD Júnior Desc. (369 caracteres)
+2025-11-03 03:15:22,949 - INFO - OK: Total de mensagens extraidas: 204
+2025-11-03 03:15:25,121 - INFO - Navegador fechado
+2025-11-03 03:15:25,131 - INFO - ====== WebDriver manager ======
+2025-11-03 03:15:25,843 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 03:15:26,120 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-03 03:15:26,370 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-03 03:15:27,394 - INFO - Abrindo WhatsApp Web...
+2025-11-03 03:16:14,459 - ERROR - Nao foi possivel detectar login no WhatsApp Web
+2025-11-03 03:16:17,460 - INFO - [1/204] Buscando grupo: HM MD Junior Barbosa
+2025-11-03 03:16:50,992 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:16:50,993 - INFO - [2/204] Buscando grupo: TT2 Rodrigo Zaborovisky
+2025-11-03 03:17:25,063 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:17:25,065 - INFO - [3/204] Buscando grupo: HM DL Renato Oliveira
+2025-11-03 03:17:59,309 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:17:59,310 - INFO - [4/204] Buscando grupo: HM Robson Otoni
+2025-11-03 03:18:33,494 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:18:33,494 - INFO - [5/204] Buscando grupo: HM Victor Teixeira
+2025-11-03 03:19:08,202 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:19:08,203 - INFO - [6/204] Buscando grupo: TT SMK BH Arthur França
+2025-11-03 03:19:49,383 - INFO - OK: [6/204] Mensagem ENVIADA para: TT SMK BH Arthur França
+2025-11-03 03:19:49,383 - INFO - [7/204] Buscando grupo: TT2 Ariel Levi
+2025-11-03 03:20:33,127 - INFO - OK: [7/204] Mensagem ENVIADA para: TT2 Ariel Levi
+2025-11-03 03:20:33,127 - INFO - [8/204] Buscando grupo: HM HA Duarte mixbets
+2025-11-03 03:21:13,858 - INFO - OK: [8/204] Mensagem ENVIADA para: HM HA Duarte mixbets
+2025-11-03 03:21:13,858 - INFO - [9/204] Buscando grupo: TT SMK BH Rafael Vainstein
+2025-11-03 03:21:54,830 - INFO - OK: [9/204] Mensagem ENVIADA para: TT SMK BH Rafael Vainstein
+2025-11-03 03:21:54,830 - INFO - [10/204] Buscando grupo: TT SMK2 Carlos Moreira
+2025-11-03 03:22:35,691 - INFO - OK: [10/204] Mensagem ENVIADA para: TT SMK2 Carlos Moreira
+2025-11-03 03:22:35,691 - INFO - [11/204] Buscando grupo: HM HA Joaquim jojoca
+2025-11-03 03:23:16,311 - INFO - OK: [11/204] Mensagem ENVIADA para: HM HA Joaquim jojoca
+2025-11-03 03:23:16,311 - INFO - [12/204] Buscando grupo: 88Vip - Work RC/Renan Cardoso
+2025-11-03 03:23:57,137 - INFO - OK: [12/204] Mensagem ENVIADA para: 88Vip - Work RC/Renan Cardoso
+2025-11-03 03:23:57,137 - INFO - [13/204] Buscando grupo: TT SMK NF Feitosa
+2025-11-03 03:24:38,001 - INFO - OK: [13/204] Mensagem ENVIADA para: TT SMK NF Feitosa
+2025-11-03 03:24:38,002 - INFO - [14/204] Buscando grupo: TT2 Peccioli
+2025-11-03 03:25:19,009 - INFO - OK: [14/204] Mensagem ENVIADA para: TT2 Peccioli
+2025-11-03 03:25:19,009 - INFO - [15/204] Buscando grupo: HM RM Adriano
+2025-11-03 03:25:59,479 - INFO - OK: [15/204] Mensagem ENVIADA para: HM RM Adriano
+2025-11-03 03:25:59,481 - INFO - [16/204] Buscando grupo: HM HRR Fellype D
+2025-11-03 03:26:40,026 - INFO - OK: [16/204] Mensagem ENVIADA para: HM HRR Fellype D
+2025-11-03 03:26:40,026 - INFO - [17/204] Buscando grupo: TT SMK2 Pedro Monjardim
+2025-11-03 03:27:20,627 - INFO - OK: [17/204] Mensagem ENVIADA para: TT SMK2 Pedro Monjardim
+2025-11-03 03:27:20,627 - INFO - [18/204] Buscando grupo: 88Vip - Work/Rômulo Amigo Thalao
+2025-11-03 03:28:01,204 - INFO - OK: [18/204] Mensagem ENVIADA para: 88Vip - Work/Rômulo Amigo Thalao
+2025-11-03 03:28:01,204 - INFO - [19/204] Buscando grupo: 88Vip - Work/Aliados
+2025-11-03 03:28:31,518 - ERROR - Erro ao enviar para 88Vip - Work/Aliados: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=141.0.7390.123); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x90fe43+66515]
+	GetHandleVerifier [0x0x90fe84+66580]
+	(No symbol) [0x0x6fdc48]
+	(No symbol) [0x0x704617]
+	(No symbol) [0x0x7069d4]
+	(No symbol) [0x0x706a68]
+	(No symbol) [0x0x7493ea]
+	(No symbol) [0x0x749481]
+	(No symbol) [0x0x740bad]
+	(No symbol) [0x0x76b1cc]
+	(No symbol) [0x0x73db74]
+	(No symbol) [0x0x76b384]
+	(No symbol) [0x0x78cba7]
+	(No symbol) [0x0x76afc6]
+	(No symbol) [0x0x73c2ca]
+	(No symbol) [0x0x73d154]
+	GetHandleVerifier [0x0xb67353+2521315]
+	GetHandleVerifier [0x0xb622d3+2500707]
+	GetHandleVerifier [0x0x937c94+229924]
+	GetHandleVerifier [0x0x9281f8+165768]
+	GetHandleVerifier [0x0x92ecad+193085]
+	GetHandleVerifier [0x0x918158+100072]
+	GetHandleVerifier [0x0x9182f0+100480]
+	GetHandleVerifier [0x0x9025aa+11066]
+	BaseThreadInitThunk [0x0x751a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-11-03 03:28:31,519 - INFO - [20/204] Buscando grupo: 88Vip - Work RC/Plininho Kz
+2025-11-03 03:29:12,052 - INFO - OK: [20/204] Mensagem ENVIADA para: 88Vip - Work RC/Plininho Kz
+2025-11-03 03:29:12,052 - INFO - [21/204] Buscando grupo: TT2 Alan Helf
+2025-11-03 03:29:52,577 - INFO - OK: [21/204] Mensagem ENVIADA para: TT2 Alan Helf
+2025-11-03 03:29:52,577 - INFO - [22/204] Buscando grupo: HM HA Igor Sorteinfinita
+2025-11-03 03:30:33,226 - INFO - OK: [22/204] Mensagem ENVIADA para: HM HA Igor Sorteinfinita
+2025-11-03 03:30:33,226 - INFO - [23/204] Buscando grupo: HM Romulo Sanford
+2025-11-03 03:31:13,702 - INFO - OK: [23/204] Mensagem ENVIADA para: HM Romulo Sanford
+2025-11-03 03:31:13,702 - INFO - [24/204] Buscando grupo: RC Bruno Neves
+2025-11-03 03:31:54,181 - INFO - OK: [24/204] Mensagem ENVIADA para: RC Bruno Neves
+2025-11-03 03:31:54,181 - INFO - [25/204] Buscando grupo: HM B. Fortal desc
+2025-11-03 03:32:34,728 - INFO - OK: [25/204] Mensagem ENVIADA para: HM B. Fortal desc
+2025-11-03 03:32:34,728 - INFO - [26/204] Buscando grupo: HM RSI Matheus Suns
+2025-11-03 03:33:15,216 - INFO - OK: [26/204] Mensagem ENVIADA para: HM RSI Matheus Suns
+2025-11-03 03:33:15,216 - INFO - [27/204] Buscando grupo: DM Marcelo
+2025-11-03 03:33:55,654 - INFO - OK: [27/204] Mensagem ENVIADA para: DM Marcelo
+2025-11-03 03:33:55,654 - INFO - [28/204] Buscando grupo: HM Fernando Gaúcho
+2025-11-03 03:34:36,301 - INFO - OK: [28/204] Mensagem ENVIADA para: HM Fernando Gaúcho
+2025-11-03 03:34:36,301 - INFO - [29/204] Buscando grupo: TT2 Demetrius
+2025-11-03 03:35:16,875 - INFO - OK: [29/204] Mensagem ENVIADA para: TT2 Demetrius
+2025-11-03 03:35:16,875 - INFO - [30/204] Buscando grupo: TT2 Gabriel Motta
+2025-11-03 03:35:57,811 - INFO - OK: [30/204] Mensagem ENVIADA para: TT2 Gabriel Motta
+2025-11-03 03:35:57,811 - INFO - [31/204] Buscando grupo: TT SMK NF André Leão
+2025-11-03 03:36:38,339 - INFO - OK: [31/204] Mensagem ENVIADA para: TT SMK NF André Leão
+2025-11-03 03:36:38,339 - INFO - [32/204] Buscando grupo: HM RSI Kikinho
+2025-11-03 03:37:18,824 - INFO - OK: [32/204] Mensagem ENVIADA para: HM RSI Kikinho
+2025-11-03 03:37:18,824 - INFO - [33/204] Buscando grupo: TT2 Tom Gelpi
+2025-11-03 03:37:59,321 - INFO - OK: [33/204] Mensagem ENVIADA para: TT2 Tom Gelpi
+2025-11-03 03:37:59,321 - INFO - [34/204] Buscando grupo: TT SMK UK João de Lorenzo
+2025-11-03 03:38:39,816 - INFO - OK: [34/204] Mensagem ENVIADA para: TT SMK UK João de Lorenzo
+2025-11-03 03:38:39,816 - INFO - [35/204] Buscando grupo: HM Tandy
+2025-11-03 03:39:20,296 - INFO - OK: [35/204] Mensagem ENVIADA para: HM Tandy
+2025-11-03 03:39:20,296 - INFO - [36/204] Buscando grupo: HM Ygor Lima
+2025-11-03 03:40:00,777 - INFO - OK: [36/204] Mensagem ENVIADA para: HM Ygor Lima
+2025-11-03 03:40:00,777 - INFO - [37/204] Buscando grupo: TT SMK Bruno Magri
+2025-11-03 03:40:41,398 - INFO - OK: [37/204] Mensagem ENVIADA para: TT SMK Bruno Magri
+2025-11-03 03:40:41,398 - INFO - [38/204] Buscando grupo: TT2 Luiz Chiaroni
+2025-11-03 03:41:21,946 - INFO - OK: [38/204] Mensagem ENVIADA para: TT2 Luiz Chiaroni
+2025-11-03 03:41:21,946 - INFO - [39/204] Buscando grupo: TT SMK João Bolizan
+2025-11-03 03:42:02,499 - INFO - OK: [39/204] Mensagem ENVIADA para: TT SMK João Bolizan
+2025-11-03 03:42:02,499 - INFO - [40/204] Buscando grupo: TT2 Victor Durante
+2025-11-03 03:42:43,000 - INFO - OK: [40/204] Mensagem ENVIADA para: TT2 Victor Durante
+2025-11-03 03:42:43,000 - INFO - [41/204] Buscando grupo: HM IR Victor Fernandes
+2025-11-03 03:43:23,450 - INFO - OK: [41/204] Mensagem ENVIADA para: HM IR Victor Fernandes
+2025-11-03 03:43:23,450 - INFO - [42/204] Buscando grupo: HM VF Vitor forte 3
+2025-11-03 03:44:03,918 - INFO - OK: [42/204] Mensagem ENVIADA para: HM VF Vitor forte 3
+2025-11-03 03:44:03,918 - INFO - [43/204] Buscando grupo: HM DG Guilherme Nogueira
+2025-11-03 03:44:44,457 - INFO - OK: [43/204] Mensagem ENVIADA para: HM DG Guilherme Nogueira
+2025-11-03 03:44:44,457 - INFO - [44/204] Buscando grupo: TT SMK UK Rafael Lutfalla
+2025-11-03 03:45:25,257 - INFO - OK: [44/204] Mensagem ENVIADA para: TT SMK UK Rafael Lutfalla
+2025-11-03 03:45:25,258 - INFO - [45/204] Buscando grupo: TT2 Guto
+2025-11-03 03:46:05,986 - INFO - OK: [45/204] Mensagem ENVIADA para: TT2 Guto
+2025-11-03 03:46:05,986 - INFO - [46/204] Buscando grupo: HM IR João Victor
+2025-11-03 03:46:46,974 - INFO - OK: [46/204] Mensagem ENVIADA para: HM IR João Victor
+2025-11-03 03:46:46,974 - INFO - [47/204] Buscando grupo: TT SMK2 Ricardo Ferrari
+2025-11-03 03:47:27,627 - INFO - OK: [47/204] Mensagem ENVIADA para: TT SMK2 Ricardo Ferrari
+2025-11-03 03:47:27,629 - INFO - [48/204] Buscando grupo: TT SMK Enrico Ditodaro
+2025-11-03 03:48:08,219 - INFO - OK: [48/204] Mensagem ENVIADA para: TT SMK Enrico Ditodaro
+2025-11-03 03:48:08,219 - INFO - [49/204] Buscando grupo: DM Parceria HM/DM
+2025-11-03 03:48:48,890 - INFO - OK: [49/204] Mensagem ENVIADA para: DM Parceria HM/DM
+2025-11-03 03:48:48,890 - INFO - [50/204] Buscando grupo: HM Bsop Silvio Melo
+2025-11-03 03:49:29,528 - INFO - OK: [50/204] Mensagem ENVIADA para: HM Bsop Silvio Melo
+2025-11-03 03:49:29,529 - INFO - [51/204] Buscando grupo: TT SMK Rafael Takeda
+2025-11-03 03:50:10,033 - INFO - OK: [51/204] Mensagem ENVIADA para: TT SMK Rafael Takeda
+2025-11-03 03:50:10,033 - INFO - [52/204] Buscando grupo: TT SMK2 Beni Khalili
+2025-11-03 03:50:13,038 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:13,040 - INFO - [53/204] Buscando grupo: TT SA Bruno Lopes
+2025-11-03 03:50:16,041 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:16,043 - INFO - [54/204] Buscando grupo: TT2 Rapha Cicone
+2025-11-03 03:50:19,045 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:19,046 - INFO - [55/204] Buscando grupo: HM DM Felipe Difini
+2025-11-03 03:50:22,049 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:22,051 - INFO - [56/204] Buscando grupo: RC Otávio Tramontina
+2025-11-03 03:50:25,052 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:25,054 - INFO - [57/204] Buscando grupo: TT2 Ximba
+2025-11-03 03:50:28,057 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:28,058 - INFO - [58/204] Buscando grupo: TT SMK Carlos Serafini
+2025-11-03 03:50:31,060 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:31,061 - INFO - [59/204] Buscando grupo: TT2 Índio
+2025-11-03 03:50:34,063 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:34,064 - INFO - [60/204] Buscando grupo: TT SMK BH Victor Freitas
+2025-11-03 03:50:37,065 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:37,065 - INFO - [61/204] Buscando grupo: HM Victor Azevedo
+2025-11-03 03:50:40,070 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:40,070 - INFO - [62/204] Buscando grupo: 88Vip - Work/Anthonny
+2025-11-03 03:50:43,073 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:43,073 - INFO - [63/204] Buscando grupo: TT SMK2 João Jubim
+2025-11-03 03:50:46,076 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:46,076 - INFO - [64/204] Buscando grupo: TT2 AB Diego
+2025-11-03 03:50:49,078 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:49,079 - INFO - [65/204] Buscando grupo: TT SMK2 Caua Cotta
+2025-11-03 03:50:52,082 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:52,082 - INFO - [66/204] Buscando grupo: HM Alexandre Pereira
+2025-11-03 03:50:55,085 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:55,086 - INFO - [67/204] Buscando grupo: 88Vip - Dudu
+2025-11-03 03:50:58,088 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:50:58,088 - INFO - [68/204] Buscando grupo: RC Gabriel Crivellaro
+2025-11-03 03:51:01,091 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:51:01,092 - INFO - [69/204] Buscando grupo: TT SMK BH Mateus Manente
+2025-11-03 03:51:04,095 - ERROR - Caixa de busca nao encontrada
+2025-11-03 03:51:04,095 - INFO - [70/204] Buscando grupo: TT2 Pepe Luz

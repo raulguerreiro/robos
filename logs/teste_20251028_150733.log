@@ -1,0 +1,111 @@
+2025-10-28 15:07:33,631 - INFO - INICIO DO TESTE
+2025-10-28 15:07:33,631 - INFO - ====== WebDriver manager ======
+2025-10-28 15:07:34,377 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:07:34,631 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:07:34,871 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:07:35,897 - INFO - OK: Navegador iniciado
+2025-10-28 15:07:35,897 - INFO - Acessando https://hmbets-sis.cti.bet/relatoriogeralv2
+2025-10-28 15:07:41,446 - INFO - Preenchendo credenciais...
+2025-10-28 15:07:44,622 - INFO - OK: Login realizado
+2025-10-28 15:07:44,622 - INFO - Extraindo mensagens APENAS dos grupos: HM Leonel Junior, 88Vip - Túlio
+2025-10-28 15:07:47,638 - INFO - Encontradas 86 linhas no total
+2025-10-28 15:07:47,705 - INFO - Pulando: HM MD Junior Barbosa (nao esta na lista de teste)
+2025-10-28 15:07:47,730 - INFO - Pulando: TT SMK Lucas Souza (nao esta na lista de teste)
+2025-10-28 15:07:47,754 - INFO - Pulando: HM Robson Otoni (nao esta na lista de teste)
+2025-10-28 15:07:47,778 - INFO - Pulando: TT SMK BH Rafael Vainstein (nao esta na lista de teste)
+2025-10-28 15:07:47,800 - INFO - Pulando: TT SMK BH Arthur França (nao esta na lista de teste)
+2025-10-28 15:07:47,822 - INFO - Pulando: HM MD Júnior Desc. (nao esta na lista de teste)
+2025-10-28 15:07:47,845 - INFO - Pulando: HM Fernando Gaúcho (nao esta na lista de teste)
+2025-10-28 15:07:47,868 - INFO - Pulando: HM Tandy (nao esta na lista de teste)
+2025-10-28 15:07:47,891 - INFO - Pulando: TT SMK João Bolizan (nao esta na lista de teste)
+2025-10-28 15:07:47,915 - INFO - Pulando: 88Vip - Gilberto Maranhão (nao esta na lista de teste)
+2025-10-28 15:07:47,937 - INFO - Pulando: TT2 Lucas Lerner (nao esta na lista de teste)
+2025-10-28 15:07:47,979 - INFO - Pulando: HM DG Guilherme Nogueira (nao esta na lista de teste)
+2025-10-28 15:07:48,011 - INFO - Pulando: TT2 Ariel Levi (nao esta na lista de teste)
+2025-10-28 15:07:48,036 - INFO - Pulando: HM RSI Kikinho (nao esta na lista de teste)
+2025-10-28 15:07:48,059 - INFO - Pulando: TT2 Rapha Cicone (nao esta na lista de teste)
+2025-10-28 15:07:48,084 - INFO - Pulando: RC Bruno Neves (nao esta na lista de teste)
+2025-10-28 15:07:48,110 - INFO - Pulando: 88Vip - Work/Anthonny (nao esta na lista de teste)
+2025-10-28 15:07:48,134 - INFO - Pulando: TT SMK NF Feitosa (nao esta na lista de teste)
+2025-10-28 15:07:48,160 - INFO - Pulando: TT2 Victor Durante (nao esta na lista de teste)
+2025-10-28 15:07:48,181 - INFO - Pulando: TT SMK2 João Jubim (nao esta na lista de teste)
+2025-10-28 15:07:48,212 - INFO - Pulando: RC Silvio Melo (nao esta na lista de teste)
+2025-10-28 15:07:48,238 - INFO - Pulando: TT SMK Enrico Ditodaro (nao esta na lista de teste)
+2025-10-28 15:07:48,282 - INFO - Pulando: TT SMK Rafael Takeda (nao esta na lista de teste)
+2025-10-28 15:07:48,312 - INFO - Pulando: HM HA Joaquim jojoca (nao esta na lista de teste)
+2025-10-28 15:07:48,342 - INFO - Pulando: RC Gabriel Crivellaro (nao esta na lista de teste)
+2025-10-28 15:07:48,370 - INFO - Pulando: TT2 Demetrius (nao esta na lista de teste)
+2025-10-28 15:07:48,397 - INFO - Pulando: TT SMK Gustavo Machado (nao esta na lista de teste)
+2025-10-28 15:07:48,422 - INFO - Pulando: TT2 Jhonattan Bonoldi (nao esta na lista de teste)
+2025-10-28 15:07:48,448 - INFO - Pulando: HM Luciano A. Brendon (nao esta na lista de teste)
+2025-10-28 15:07:48,471 - INFO - Pulando: HM RSI Otavio Poker (nao esta na lista de teste)
+2025-10-28 15:07:48,503 - INFO - Pulando: TT2 Tom Gelpi (nao esta na lista de teste)
+2025-10-28 15:07:48,536 - INFO - Pulando: TT SA Bruno Lopes (nao esta na lista de teste)
+2025-10-28 15:07:48,559 - INFO - Pulando: TT SMK2 Candido (nao esta na lista de teste)
+2025-10-28 15:07:48,582 - INFO - Pulando: DM Marcelo (nao esta na lista de teste)
+2025-10-28 15:07:48,605 - INFO - Pulando: HM IR Sheikela (nao esta na lista de teste)
+2025-10-28 15:07:48,626 - INFO - Pulando: HM DMM Tomás (nao esta na lista de teste)
+2025-10-28 15:07:48,647 - INFO - Pulando: TT SMK BH Antonio Henrique Ferreira (nao esta na lista de teste)
+2025-10-28 15:07:48,669 - INFO - Pulando: TT SMK BH Eduardo Guimarães (nao esta na lista de teste)
+2025-10-28 15:07:48,696 - INFO - [TESTE] Processando: HM Leonel Junior
+2025-10-28 15:07:52,540 - INFO - OK: Mensagem extraida: HM Leonel Junior (376 caracteres)
+2025-10-28 15:07:53,398 - INFO - Pulando: HM DMM Miguel G. (nao esta na lista de teste)
+2025-10-28 15:07:53,418 - INFO - Pulando: HM VF Vitor Forte (nao esta na lista de teste)
+2025-10-28 15:07:53,438 - INFO - Pulando: TT SMK UK André Gorentzvaig (nao esta na lista de teste)
+2025-10-28 15:07:53,462 - INFO - Pulando: RC Otávio Tramontina (nao esta na lista de teste)
+2025-10-28 15:07:53,484 - INFO - Pulando: TT SMK Johny Lara (nao esta na lista de teste)
+2025-10-28 15:07:53,507 - INFO - Pulando: TT SMK2 Carlos Moreira (nao esta na lista de teste)
+2025-10-28 15:07:53,529 - INFO - Pulando: TT2 Guto (nao esta na lista de teste)
+2025-10-28 15:07:53,551 - INFO - Pulando: HM HRR Andre Felipe (nao esta na lista de teste)
+2025-10-28 15:07:53,574 - INFO - Pulando: 88Vip - Tulio (nao esta na lista de teste)
+2025-10-28 15:07:53,596 - INFO - Pulando: 88Vip - Work/Rômulo Amigo Thalao (nao esta na lista de teste)
+2025-10-28 15:07:53,620 - INFO - Pulando: TT SA Antonio B (nao esta na lista de teste)
+2025-10-28 15:07:53,642 - INFO - Pulando: TT SMK2 Gustavo Cocheira (nao esta na lista de teste)
+2025-10-28 15:07:53,664 - INFO - Pulando: TT2 Índio (nao esta na lista de teste)
+2025-10-28 15:07:53,685 - INFO - Pulando: TT SA Yuri Ferreira (nao esta na lista de teste)
+2025-10-28 15:07:53,708 - INFO - Pulando: TT 07 SP Thomas Gotsis (nao esta na lista de teste)
+2025-10-28 15:07:53,729 - INFO - Pulando: HM VE Miguelzin (nao esta na lista de teste)
+2025-10-28 15:07:53,750 - INFO - Pulando: TT SMK UK Rafael Lutfalla (nao esta na lista de teste)
+2025-10-28 15:07:53,773 - INFO - Pulando: HM Aurélio (nao esta na lista de teste)
+2025-10-28 15:07:53,795 - INFO - Pulando: 88Vip - Work/Juarez (nao esta na lista de teste)
+2025-10-28 15:07:53,817 - INFO - Pulando: HM Emanuel Vieira (nao esta na lista de teste)
+2025-10-28 15:07:53,840 - INFO - Pulando: HM Bsop Silvio Melo (nao esta na lista de teste)
+2025-10-28 15:07:53,862 - INFO - Pulando: TT SMK BH Matheus Meirelles (nao esta na lista de teste)
+2025-10-28 15:07:53,884 - INFO - Pulando: Felipe Gondim (nao esta na lista de teste)
+2025-10-28 15:07:53,904 - INFO - Pulando: 88Vip - Work/Vinicius (nao esta na lista de teste)
+2025-10-28 15:07:53,925 - INFO - Pulando: TT SMK2 Lucas Youle (nao esta na lista de teste)
+2025-10-28 15:07:53,945 - INFO - Pulando: TT RJ Conrado Fleury (nao esta na lista de teste)
+2025-10-28 15:07:53,966 - INFO - Pulando: 88Vip - Work/Marcelo (nao esta na lista de teste)
+2025-10-28 15:07:53,989 - INFO - Pulando: 88Vip - Pedro Ikki (nao esta na lista de teste)
+2025-10-28 15:07:54,010 - INFO - Pulando: 88Vip - Work RC/Renan Cardoso (nao esta na lista de teste)
+2025-10-28 15:07:54,033 - INFO - Pulando: HM IR Fernando Guilherme RN (nao esta na lista de teste)
+2025-10-28 15:07:54,056 - INFO - Pulando: TT2 Ximba (nao esta na lista de teste)
+2025-10-28 15:07:54,078 - INFO - Pulando: TT SMK Pedro Fernandes (nao esta na lista de teste)
+2025-10-28 15:07:54,099 - INFO - Pulando: TT2 Tiago Barreira (nao esta na lista de teste)
+2025-10-28 15:07:54,120 - INFO - Pulando: RC João Azambuja (nao esta na lista de teste)
+2025-10-28 15:07:54,141 - INFO - Pulando: RC Léo Paiva (nao esta na lista de teste)
+2025-10-28 15:07:54,160 - INFO - Pulando: TT2 Pedro Gualtieri (nao esta na lista de teste)
+2025-10-28 15:07:54,180 - INFO - Pulando: TT2 Rodrigo Zaborovisky (nao esta na lista de teste)
+2025-10-28 15:07:54,203 - INFO - Pulando: TT SMK2 Joao Marcelo (nao esta na lista de teste)
+2025-10-28 15:07:54,223 - INFO - Pulando: TT £ SMK UK2 Jaime John (nao esta na lista de teste)
+2025-10-28 15:07:54,244 - INFO - Pulando: HM Renan/Bruno (nao esta na lista de teste)
+2025-10-28 15:07:54,266 - INFO - Pulando: TT2 Joao Dhelomme (nao esta na lista de teste)
+2025-10-28 15:07:54,289 - INFO - Pulando: TT SMK Guiga Vizoni (nao esta na lista de teste)
+2025-10-28 15:07:54,312 - INFO - Pulando: TT SMK BH Felipe Mattar (nao esta na lista de teste)
+2025-10-28 15:07:54,336 - INFO - Pulando: TT2 Bruno Heller (nao esta na lista de teste)
+2025-10-28 15:07:54,361 - INFO - Pulando: HM MD Camila (nao esta na lista de teste)
+2025-10-28 15:07:54,383 - INFO - Pulando: HM LM Rodrigo (nao esta na lista de teste)
+2025-10-28 15:07:54,405 - INFO - Pulando: HM FS Rodrigo Arruda (nao esta na lista de teste)
+2025-10-28 15:07:54,405 - INFO - OK: Total de mensagens extraidas para TESTE: 1
+2025-10-28 15:07:56,526 - INFO - Navegador fechado
+2025-10-28 15:07:59,322 - INFO - ====== WebDriver manager ======
+2025-10-28 15:08:00,006 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:08:00,241 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-28 15:08:00,489 - INFO - Driver [C:\Users\jose_\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-28 15:08:01,529 - INFO - Abrindo WhatsApp Web...
+2025-10-28 15:09:08,009 - ERROR - Nao foi possivel detectar login no WhatsApp Web
+2025-10-28 15:09:11,010 - INFO - Buscando grupo: HM Leonel Junior
+2025-10-28 15:10:19,706 - ERROR - Grupo NAO encontrado: HM Leonel Junior
+2025-10-28 15:10:19,707 - INFO - OK: Relatorio salvo em: relatorios/teste_20251028_151019.txt
+2025-10-28 15:10:22,016 - INFO - WhatsApp fechado
+2025-10-28 15:10:22,016 - INFO - FIM DO TESTE
